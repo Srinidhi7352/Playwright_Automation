@@ -1,0 +1,806 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "app-store" [ref=e8] [cursor=pointer]:
+          - /url: /
+          - img "app-store" [ref=e9] [cursor=pointer]
+        - button "Gurugram" [active] [ref=e11] [cursor=pointer]:
+          - generic [ref=e12] [cursor=pointer]:
+            - img [ref=e14] [cursor=pointer]
+            - generic [ref=e17] [cursor=pointer]:
+              - generic [ref=e18] [cursor=pointer]: Gurugram
+              - generic [ref=e19] [cursor=pointer]: Haryana
+      - generic [ref=e20]:
+        - generic [ref=e22]:
+          - link "For you" [ref=e23] [cursor=pointer]:
+            - /url: /
+          - link "Dining" [ref=e24] [cursor=pointer]:
+            - /url: /dining/
+          - link "Events" [ref=e25] [cursor=pointer]:
+            - /url: /events/
+          - link "Movies" [ref=e26] [cursor=pointer]:
+            - /url: /movies/
+          - link "Activities" [ref=e27] [cursor=pointer]:
+            - /url: /activities/
+        - generic [ref=e28]:
+          - link "Search for events, movies and restaurants" [ref=e30] [cursor=pointer]:
+            - /url: /search
+            - generic [ref=e31] [cursor=pointer]:
+              - img [ref=e33] [cursor=pointer]
+              - generic [ref=e35] [cursor=pointer]: Search for events, movies and restaurants
+          - button "User Avatar" [ref=e36] [cursor=pointer]:
+            - img [ref=e38] [cursor=pointer]
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e47]: Top Hindi movies near you
+        - generic [ref=e48]:
+          - link "Jolly LLB 3 Jolly LLB 3 UA16+ | Hindi" [ref=e49] [cursor=pointer]:
+            - /url: https://www.district.in/movies/jolly-llb-3-movie-tickets-in-gurgaon-MV172789
+            - generic [ref=e51] [cursor=pointer]:
+              - img "Jolly LLB 3" [ref=e52] [cursor=pointer]
+              - generic [ref=e53] [cursor=pointer]:
+                - heading "Jolly LLB 3" [level=5] [ref=e54] [cursor=pointer]
+                - generic [ref=e55] [cursor=pointer]: UA16+ | Hindi
+          - link "Shin Chan The Spicy Kasukabe Dancers in India Shin Chan The Spicy Kasukabe Dancers in India U | Hindi" [ref=e56] [cursor=pointer]:
+            - /url: https://www.district.in/movies/shin-chan-the-spicy-kasukabe-dancers-in-india-movie-tickets-in-gurgaon-MV198610
+            - generic [ref=e58] [cursor=pointer]:
+              - img "Shin Chan The Spicy Kasukabe Dancers in India" [ref=e59] [cursor=pointer]
+              - generic [ref=e60] [cursor=pointer]:
+                - heading "Shin Chan The Spicy Kasukabe Dancers in India" [level=5] [ref=e61] [cursor=pointer]
+                - generic [ref=e62] [cursor=pointer]: U | Hindi
+          - 'link "Chainsaw Man - The Movie: Reze Arc Chainsaw Man - The Movie: Reze Arc A | Hindi and 1 more" [ref=e63] [cursor=pointer]':
+            - /url: https://www.district.in/movies/chainsaw-man-the-movie-reze-arc-movie-tickets-in-gurgaon-MV199354
+            - generic [ref=e65] [cursor=pointer]:
+              - 'img "Chainsaw Man - The Movie: Reze Arc" [ref=e66] [cursor=pointer]'
+              - generic [ref=e67] [cursor=pointer]:
+                - 'heading "Chainsaw Man - The Movie: Reze Arc" [level=5] [ref=e68] [cursor=pointer]'
+                - generic [ref=e69] [cursor=pointer]: A | Hindi and 1 more
+          - link "Homebound Homebound UA16+ | Hindi" [ref=e70] [cursor=pointer]:
+            - /url: https://www.district.in/movies/homebound-movie-tickets-in-gurgaon-MV206138
+            - generic [ref=e72] [cursor=pointer]:
+              - img "Homebound" [ref=e73] [cursor=pointer]
+              - generic [ref=e74] [cursor=pointer]:
+                - heading "Homebound" [level=5] [ref=e75] [cursor=pointer]
+                - generic [ref=e76] [cursor=pointer]: UA16+ | Hindi
+      - generic [ref=e77]:
+        - generic [ref=e81]: Steal of the Week
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - link "Play-Arena" [ref=e84] [cursor=pointer]:
+              - /url: "#"
+              - img "Play-Arena" [ref=e86] [cursor=pointer]
+            - link "Zooper" [ref=e87] [cursor=pointer]:
+              - /url: "#"
+              - img "Zooper" [ref=e89] [cursor=pointer]
+            - link "MOI" [ref=e90] [cursor=pointer]:
+              - /url: "#"
+              - img "MOI" [ref=e92] [cursor=pointer]
+            - link "Turbo Track" [ref=e93] [cursor=pointer]:
+              - /url: "#"
+              - img "Turbo Track" [ref=e95] [cursor=pointer]
+          - button [ref=e96] [cursor=pointer]
+      - generic [ref=e98]:
+        - generic [ref=e102]: Discover the best of Music Events
+        - generic [ref=e103]:
+          - generic [ref=e104]:
+            - link "Dandia Night | Float by Duty Free Sat, 27 Sep – Sun, 28 Sep, 7:30 PM Dandia Night | Float by Duty Free Float by Duty Free, Noida ₹249 onwards" [ref=e105] [cursor=pointer]:
+              - /url: https://www.district.in/events/dandia-night-float-by-duty-free-sep26-2025-buy-tickets
+              - generic [ref=e107] [cursor=pointer]:
+                - img "Dandia Night | Float by Duty Free" [ref=e108] [cursor=pointer]
+                - generic [ref=e109] [cursor=pointer]:
+                  - generic [ref=e110] [cursor=pointer]: Sat, 27 Sep – Sun, 28 Sep, 7:30 PM
+                  - heading "Dandia Night | Float by Duty Free" [level=5] [ref=e111] [cursor=pointer]
+                  - generic [ref=e112] [cursor=pointer]: Float by Duty Free, Noida
+                  - generic [ref=e113] [cursor=pointer]: ₹249 onwards
+            - link "Comedy, Poetry, Storytelling & Music - Saturday Open Mic Delhi Every Sat, 5:00 PM to 7:30 PM Comedy, Poetry, Storytelling & Music - Saturday Open Mic Delhi Unmukt Studio, Delhi/NCR ₹149 onwards" [ref=e114] [cursor=pointer]:
+              - /url: https://www.district.in/events/comedy-poetry-storytelling-music-saturday-open-mic-delhi-nov30-2024-buy-tickets
+              - generic [ref=e116] [cursor=pointer]:
+                - img "Comedy, Poetry, Storytelling & Music - Saturday Open Mic Delhi" [ref=e117] [cursor=pointer]
+                - generic [ref=e118] [cursor=pointer]:
+                  - generic [ref=e119] [cursor=pointer]: Every Sat, 5:00 PM to 7:30 PM
+                  - heading "Comedy, Poetry, Storytelling & Music - Saturday Open Mic Delhi" [level=5] [ref=e120] [cursor=pointer]
+                  - generic [ref=e121] [cursor=pointer]: Unmukt Studio, Delhi/NCR
+                  - generic [ref=e122] [cursor=pointer]: ₹149 onwards
+            - link "Royal Enfield Motoverse 2025 Fri, 21 Nov, 12:00 PM Royal Enfield Motoverse 2025 Hill Top Goa, Goa ₹2499 onwards" [ref=e123] [cursor=pointer]:
+              - /url: https://www.district.in/events/royal-enfield-motoverse-2025-buy-tickets
+              - generic [ref=e125] [cursor=pointer]:
+                - img "Royal Enfield Motoverse 2025" [ref=e126] [cursor=pointer]
+                - generic [ref=e127] [cursor=pointer]:
+                  - generic [ref=e128] [cursor=pointer]: Fri, 21 Nov, 12:00 PM
+                  - heading "Royal Enfield Motoverse 2025" [level=5] [ref=e129] [cursor=pointer]
+                  - generic [ref=e130] [cursor=pointer]: Hill Top Goa, Goa
+                  - generic [ref=e131] [cursor=pointer]: ₹2499 onwards
+            - link "Goa Sunsplash 2026 Sat, 17 Jan, 2:00 PM Goa Sunsplash 2026 Thalassa Beach Boutique Resort, Goa ₹4000" [ref=e132] [cursor=pointer]:
+              - /url: https://www.district.in/events/goa-sunsplash-2026-jan17-2026-buy-tickets
+              - generic [ref=e134] [cursor=pointer]:
+                - img "Goa Sunsplash 2026" [ref=e135] [cursor=pointer]
+                - generic [ref=e136] [cursor=pointer]:
+                  - generic [ref=e137] [cursor=pointer]: Sat, 17 Jan, 2:00 PM
+                  - heading "Goa Sunsplash 2026" [level=5] [ref=e138] [cursor=pointer]
+                  - generic [ref=e139] [cursor=pointer]: Thalassa Beach Boutique Resort, Goa
+                  - generic [ref=e140] [cursor=pointer]: ₹4000
+            - link "offer Pay only 50% to reserve your tickets 22 Nov - 23 Nov, 3PM Rolling Loud India | Hip-Hop Festival | Karan Aujla, Central Cee Loud Park, Kharghar, Mumbai ₹7000 onwards" [ref=e141] [cursor=pointer]:
+              - /url: https://www.district.in/events/rolling-loud-india-buy-tickets
+              - generic [ref=e143] [cursor=pointer]:
+                - generic [ref=e145] [cursor=pointer]:
+                  - img "offer" [ref=e146] [cursor=pointer]
+                  - generic [ref=e147] [cursor=pointer]: Pay only 50% to reserve your tickets
+                - generic [ref=e148] [cursor=pointer]:
+                  - generic [ref=e149] [cursor=pointer]: 22 Nov - 23 Nov, 3PM
+                  - heading "Rolling Loud India | Hip-Hop Festival | Karan Aujla, Central Cee" [level=5] [ref=e150] [cursor=pointer]
+                  - generic [ref=e151] [cursor=pointer]: Loud Park, Kharghar, Mumbai
+                  - generic [ref=e152] [cursor=pointer]: ₹7000 onwards
+            - link "offer Pay only 50% to reserve your tickets Wed, 29 Oct, 6:30 PM Enrique Iglesias Live in Concert - New Show MMRDA Grounds, Mumbai ₹5000 onwards" [ref=e153] [cursor=pointer]:
+              - /url: https://www.district.in/events/enrique-iglesias-live-in-concert-second-show-2025-buy-tickets
+              - generic [ref=e155] [cursor=pointer]:
+                - generic [ref=e157] [cursor=pointer]:
+                  - img "offer" [ref=e158] [cursor=pointer]
+                  - generic [ref=e159] [cursor=pointer]: Pay only 50% to reserve your tickets
+                - generic [ref=e160] [cursor=pointer]:
+                  - generic [ref=e161] [cursor=pointer]: Wed, 29 Oct, 6:30 PM
+                  - heading "Enrique Iglesias Live in Concert - New Show" [level=5] [ref=e162] [cursor=pointer]
+                  - generic [ref=e163] [cursor=pointer]: MMRDA Grounds, Mumbai
+                  - generic [ref=e164] [cursor=pointer]: ₹5000 onwards
+            - link "Sat, 04 Oct, 5:00 PM Eric Prydz India 2025 | Delhi IG Indoor Stadium, Delhi/NCR ₹3200 onwards" [ref=e165] [cursor=pointer]:
+              - /url: https://www.district.in/events/eric-prydz-india-2025-delhi-buy-tickets
+              - generic [ref=e169] [cursor=pointer]:
+                - generic [ref=e170] [cursor=pointer]: Sat, 04 Oct, 5:00 PM
+                - heading "Eric Prydz India 2025 | Delhi" [level=5] [ref=e171] [cursor=pointer]
+                - generic [ref=e172] [cursor=pointer]: IG Indoor Stadium, Delhi/NCR
+                - generic [ref=e173] [cursor=pointer]: ₹3200 onwards
+            - link "Sat, 27 Sep, 7:00 PM Bollywood Dandiya Night PSOI club, nehru park, chanakyapuri, Delhi/NCR ₹1299 onwards" [ref=e174] [cursor=pointer]:
+              - /url: https://www.district.in/events/bollywood-dandiya-night-sep27-2025-buy-tickets
+              - generic [ref=e178] [cursor=pointer]:
+                - generic [ref=e179] [cursor=pointer]: Sat, 27 Sep, 7:00 PM
+                - heading "Bollywood Dandiya Night" [level=5] [ref=e180] [cursor=pointer]
+                - generic [ref=e181] [cursor=pointer]: PSOI club, nehru park, chanakyapuri, Delhi/NCR
+                - generic [ref=e182] [cursor=pointer]: ₹1299 onwards
+            - link "Sat, 08 Nov, 8:00 PM Papon | Shaam-E-Mehfil | Delhi Zorba Entertainment Private Limited, Delhi/NCR ₹1999 onwards" [ref=e183] [cursor=pointer]:
+              - /url: https://www.district.in/events/shaamemehfil-by-papon-delhi-buy-tickets
+              - generic [ref=e187] [cursor=pointer]:
+                - generic [ref=e188] [cursor=pointer]: Sat, 08 Nov, 8:00 PM
+                - heading "Papon | Shaam-E-Mehfil | Delhi" [level=5] [ref=e189] [cursor=pointer]
+                - generic [ref=e190] [cursor=pointer]: Zorba Entertainment Private Limited, Delhi/NCR
+                - generic [ref=e191] [cursor=pointer]: ₹1999 onwards
+            - link "offer Pay only 50% to reserve your tickets Sun, 09 Nov, 7:00 PM Akon India Tour 2025 | Delhi Gate No 14, Jawaharlal Nehru Stadium, Delhi/NCR ₹2999 onwards" [ref=e192] [cursor=pointer]:
+              - /url: https://www.district.in/events/akon-india-tour-2025-delhi-buy-tickets
+              - generic [ref=e194] [cursor=pointer]:
+                - generic [ref=e196] [cursor=pointer]:
+                  - img "offer" [ref=e197] [cursor=pointer]
+                  - generic [ref=e198] [cursor=pointer]: Pay only 50% to reserve your tickets
+                - generic [ref=e199] [cursor=pointer]:
+                  - generic [ref=e200] [cursor=pointer]: Sun, 09 Nov, 7:00 PM
+                  - heading "Akon India Tour 2025 | Delhi" [level=5] [ref=e201] [cursor=pointer]
+                  - generic [ref=e202] [cursor=pointer]: Gate No 14, Jawaharlal Nehru Stadium, Delhi/NCR
+                  - generic [ref=e203] [cursor=pointer]: ₹2999 onwards
+          - button [ref=e204] [cursor=pointer]
+      - generic [ref=e206]:
+        - generic [ref=e210]: Hits from previous weeks
+        - generic [ref=e211]:
+          - link "Jolly LLB 3 UA16+ | Hindi" [ref=e212] [cursor=pointer]:
+            - /url: https://www.district.in/movies/jolly-llb-3-movie-tickets-in-gurgaon-MV172789
+            - generic [ref=e216] [cursor=pointer]:
+              - heading "Jolly LLB 3" [level=5] [ref=e217] [cursor=pointer]
+              - generic [ref=e218] [cursor=pointer]: UA16+ | Hindi
+          - 'link "Demon Slayer: Kimetsu no Yaiba Infinity Castle UA13+ | Japanese and 2 more" [ref=e219] [cursor=pointer]':
+            - /url: https://www.district.in/movies/demon-slayer-kimetsu-no-yaiba-infinity-castle-movie-tickets-in-gurgaon-MV191860
+            - generic [ref=e223] [cursor=pointer]:
+              - 'heading "Demon Slayer: Kimetsu no Yaiba Infinity Castle" [level=5] [ref=e224] [cursor=pointer]'
+              - generic [ref=e225] [cursor=pointer]: UA13+ | Japanese and 2 more
+          - 'link "The Conjuring: Last Rites A | Hindi and 1 more" [ref=e226] [cursor=pointer]':
+            - /url: https://www.district.in/movies/the-conjuring-last-rites-movie-tickets-in-gurgaon-MV175734
+            - generic [ref=e230] [cursor=pointer]:
+              - 'heading "The Conjuring: Last Rites" [level=5] [ref=e231] [cursor=pointer]'
+              - generic [ref=e232] [cursor=pointer]: A | Hindi and 1 more
+          - link "Mirai UA16+ | Hindi and 1 more" [ref=e233] [cursor=pointer]:
+            - /url: https://www.district.in/movies/mirai-movie-tickets-in-gurgaon-MV172573
+            - generic [ref=e237] [cursor=pointer]:
+              - heading "Mirai" [level=5] [ref=e238] [cursor=pointer]
+              - generic [ref=e239] [cursor=pointer]: UA16+ | Hindi and 1 more
+      - generic [ref=e240]:
+        - generic [ref=e244]: India’s Top Events
+        - generic [ref=e245]:
+          - generic [ref=e246]:
+            - link "Sat, 27 Sep – Sun, 28 Sep, 2:00 PM The Great Indian Garba Fest 2.0 NSIC Exhibition Ground Gate 6, Delhi/NCR ₹999 onwards" [ref=e247] [cursor=pointer]:
+              - /url: https://www.district.in/events/the-great-indian-garba-2-2025-buy-tickets
+              - generic [ref=e251] [cursor=pointer]:
+                - generic [ref=e252] [cursor=pointer]: Sat, 27 Sep – Sun, 28 Sep, 2:00 PM
+                - heading "The Great Indian Garba Fest 2.0" [level=5] [ref=e253] [cursor=pointer]
+                - generic [ref=e254] [cursor=pointer]: NSIC Exhibition Ground Gate 6, Delhi/NCR
+                - generic [ref=e255] [cursor=pointer]: ₹999 onwards
+            - link "Sun, 28 Sep, 4:00 PM Rock N Dhol Shubharambh – Delhi's Biggest Disco Dandiya Festival | Navratri 2025 Jawaharlal Nehru Stadium Delhi Gate 2, Delhi/NCR ₹1499 onwards" [ref=e256] [cursor=pointer]:
+              - /url: https://www.district.in/events/rock-n-dhol-shubharambh-delhis-biggest-disco-dandiya-festival-navratri-2025-buy-tickets
+              - generic [ref=e260] [cursor=pointer]:
+                - generic [ref=e261] [cursor=pointer]: Sun, 28 Sep, 4:00 PM
+                - heading "Rock N Dhol Shubharambh – Delhi's Biggest Disco Dandiya Festival | Navratri 2025" [level=5] [ref=e262] [cursor=pointer]
+                - generic [ref=e263] [cursor=pointer]: Jawaharlal Nehru Stadium Delhi Gate 2, Delhi/NCR
+                - generic [ref=e264] [cursor=pointer]: ₹1499 onwards
+            - link "Sun, 28 Sep, 6:00 PM Global Garba Festival 2025 Sunder Nursery, Delhi/NCR ₹1199 onwards" [ref=e265] [cursor=pointer]:
+              - /url: https://www.district.in/events/global-garba-festival-2025-sep26-2025-buy-tickets
+              - generic [ref=e269] [cursor=pointer]:
+                - generic [ref=e270] [cursor=pointer]: Sun, 28 Sep, 6:00 PM
+                - heading "Global Garba Festival 2025" [level=5] [ref=e271] [cursor=pointer]
+                - generic [ref=e272] [cursor=pointer]: Sunder Nursery, Delhi/NCR
+                - generic [ref=e273] [cursor=pointer]: ₹1199 onwards
+            - link "Sat, 27 Sep – Sun, 28 Sep, 6:00 PM Pacific Dandiya Nights Pacific Mall Tagore Garden, Delhi/NCR ₹5000" [ref=e274] [cursor=pointer]:
+              - /url: https://www.district.in/events/pacific-dandiya-nights-sep26-2025-buy-tickets
+              - generic [ref=e278] [cursor=pointer]:
+                - generic [ref=e279] [cursor=pointer]: Sat, 27 Sep – Sun, 28 Sep, 6:00 PM
+                - heading "Pacific Dandiya Nights" [level=5] [ref=e280] [cursor=pointer]
+                - generic [ref=e281] [cursor=pointer]: Pacific Mall Tagore Garden, Delhi/NCR
+                - generic [ref=e282] [cursor=pointer]: ₹5000
+            - link "Sat, 27 Sep, 7:00 PM Dandiya Nights at Rcube Monad Mall | Noida Rcube Monad Noida, Noida ₹1499" [ref=e283] [cursor=pointer]:
+              - /url: https://www.district.in/events/dandiya-nights-at-rcube-monad-mall-noida-sep26-2025-buy-tickets
+              - generic [ref=e287] [cursor=pointer]:
+                - generic [ref=e288] [cursor=pointer]: Sat, 27 Sep, 7:00 PM
+                - heading "Dandiya Nights at Rcube Monad Mall | Noida" [level=5] [ref=e289] [cursor=pointer]
+                - generic [ref=e290] [cursor=pointer]: Rcube Monad Noida, Noida
+                - generic [ref=e291] [cursor=pointer]: ₹1499
+            - link "September 27 | 8PM Onwards Maa No Garbo by DJ Toyota Sargam farm, Ahmedabad ₹2000" [ref=e292] [cursor=pointer]:
+              - /url: https://www.district.in/events/maa-no-garbo-by-dj-toyota-sep27-2025-buy-tickets
+              - generic [ref=e296] [cursor=pointer]:
+                - generic [ref=e297] [cursor=pointer]: September 27 | 8PM Onwards
+                - heading "Maa No Garbo by DJ Toyota" [level=5] [ref=e298] [cursor=pointer]
+                - generic [ref=e299] [cursor=pointer]: Sargam farm, Ahmedabad
+                - generic [ref=e300] [cursor=pointer]: ₹2000
+            - link "October 11 | 7:30PM 70th Hyundai Filmfare Awards 2025 with Gujarat Tourism EKA Arena, Ahmedabad ₹5000 onwards" [ref=e301] [cursor=pointer]:
+              - /url: https://www.district.in/events/70th-hyundai-filmfare-awards-2025-with-gujarat-tourism-buy-tickets
+              - generic [ref=e305] [cursor=pointer]:
+                - generic [ref=e306] [cursor=pointer]: October 11 | 7:30PM
+                - heading "70th Hyundai Filmfare Awards 2025 with Gujarat Tourism" [level=5] [ref=e307] [cursor=pointer]
+                - generic [ref=e308] [cursor=pointer]: EKA Arena, Ahmedabad
+                - generic [ref=e309] [cursor=pointer]: ₹5000 onwards
+            - link "offer Pay only 50% to reserve your tickets 22 Nov - 23 Nov, 3PM Rolling Loud India | Hip-Hop Festival | Karan Aujla, Central Cee Loud Park, Kharghar, Mumbai ₹7000 onwards" [ref=e310] [cursor=pointer]:
+              - /url: https://www.district.in/events/rolling-loud-india-buy-tickets
+              - generic [ref=e312] [cursor=pointer]:
+                - generic [ref=e314] [cursor=pointer]:
+                  - img "offer" [ref=e315] [cursor=pointer]
+                  - generic [ref=e316] [cursor=pointer]: Pay only 50% to reserve your tickets
+                - generic [ref=e317] [cursor=pointer]:
+                  - generic [ref=e318] [cursor=pointer]: 22 Nov - 23 Nov, 3PM
+                  - heading "Rolling Loud India | Hip-Hop Festival | Karan Aujla, Central Cee" [level=5] [ref=e319] [cursor=pointer]
+                  - generic [ref=e320] [cursor=pointer]: Loud Park, Kharghar, Mumbai
+                  - generic [ref=e321] [cursor=pointer]: ₹7000 onwards
+            - link "offer Pay only 50% to reserve your tickets Wed, 29 Oct, 6:30 PM Enrique Iglesias Live in Concert - New Show MMRDA Grounds, Mumbai ₹5000 onwards" [ref=e322] [cursor=pointer]:
+              - /url: https://www.district.in/events/enrique-iglesias-live-in-concert-second-show-2025-buy-tickets
+              - generic [ref=e324] [cursor=pointer]:
+                - generic [ref=e326] [cursor=pointer]:
+                  - img "offer" [ref=e327] [cursor=pointer]
+                  - generic [ref=e328] [cursor=pointer]: Pay only 50% to reserve your tickets
+                - generic [ref=e329] [cursor=pointer]:
+                  - generic [ref=e330] [cursor=pointer]: Wed, 29 Oct, 6:30 PM
+                  - heading "Enrique Iglesias Live in Concert - New Show" [level=5] [ref=e331] [cursor=pointer]
+                  - generic [ref=e332] [cursor=pointer]: MMRDA Grounds, Mumbai
+                  - generic [ref=e333] [cursor=pointer]: ₹5000 onwards
+            - link "Sun, 23 Nov, 5:00 PM A.R. Rahman Live in Pune Maharashtra Cricket Association Stadium, Pune ₹1499 onwards" [ref=e334] [cursor=pointer]:
+              - /url: https://www.district.in/events/a-r-rahman-live-in-pune-november-buy-tickets
+              - generic [ref=e338] [cursor=pointer]:
+                - generic [ref=e339] [cursor=pointer]: Sun, 23 Nov, 5:00 PM
+                - heading "A.R. Rahman Live in Pune" [level=5] [ref=e340] [cursor=pointer]
+                - generic [ref=e341] [cursor=pointer]: Maharashtra Cricket Association Stadium, Pune
+                - generic [ref=e342] [cursor=pointer]: ₹1499 onwards
+            - link "Sat, 06 Dec, 7:00 PM Sunidhi Chauhan I Am Home | Live in Pune Suryakant Kakade Farms, Pune ₹1399 onwards" [ref=e343] [cursor=pointer]:
+              - /url: https://www.district.in/events/sunidhi-chauhan-i-am-home-live-in-pune-dec-2025-buy-tickets
+              - generic [ref=e347] [cursor=pointer]:
+                - generic [ref=e348] [cursor=pointer]: Sat, 06 Dec, 7:00 PM
+                - heading "Sunidhi Chauhan I Am Home | Live in Pune" [level=5] [ref=e349] [cursor=pointer]
+                - generic [ref=e350] [cursor=pointer]: Suryakant Kakade Farms, Pune
+                - generic [ref=e351] [cursor=pointer]: ₹1399 onwards
+            - link "Sat, 25 Oct, 7:00 PM Quake Halloween Nights ft. Talwiinder Quake Arena, Hyderabad ₹1199 onwards" [ref=e352] [cursor=pointer]:
+              - /url: https://www.district.in/events/quake-halloween-nights-ft-talwiinder-sep25-2025-buy-tickets
+              - generic [ref=e356] [cursor=pointer]:
+                - generic [ref=e357] [cursor=pointer]: Sat, 25 Oct, 7:00 PM
+                - heading "Quake Halloween Nights ft. Talwiinder" [level=5] [ref=e358] [cursor=pointer]
+                - generic [ref=e359] [cursor=pointer]: Quake Arena, Hyderabad
+                - generic [ref=e360] [cursor=pointer]: ₹1199 onwards
+          - button [ref=e361] [cursor=pointer]
+      - generic [ref=e363]:
+        - generic [ref=e367]: Premiering this week
+        - generic [ref=e368]:
+          - link "Shin Chan The Spicy Kasukabe Dancers in India U | Hindi" [ref=e369] [cursor=pointer]:
+            - /url: https://www.district.in/movies/shin-chan-the-spicy-kasukabe-dancers-in-india-movie-tickets-in-gurgaon-MV198610
+            - generic [ref=e373] [cursor=pointer]:
+              - heading "Shin Chan The Spicy Kasukabe Dancers in India" [level=5] [ref=e374] [cursor=pointer]
+              - generic [ref=e375] [cursor=pointer]: U | Hindi
+          - 'link "Chainsaw Man - The Movie: Reze Arc A | Hindi and 1 more" [ref=e376] [cursor=pointer]':
+            - /url: https://www.district.in/movies/chainsaw-man-the-movie-reze-arc-movie-tickets-in-gurgaon-MV199354
+            - generic [ref=e380] [cursor=pointer]:
+              - 'heading "Chainsaw Man - The Movie: Reze Arc" [level=5] [ref=e381] [cursor=pointer]'
+              - generic [ref=e382] [cursor=pointer]: A | Hindi and 1 more
+          - link "One Battle After Another A | English" [ref=e383] [cursor=pointer]:
+            - /url: https://www.district.in/movies/one-battle-after-another-movie-tickets-in-gurgaon-MV194432
+            - generic [ref=e387] [cursor=pointer]:
+              - heading "One Battle After Another" [level=5] [ref=e388] [cursor=pointer]
+              - generic [ref=e389] [cursor=pointer]: A | English
+          - link "Homebound UA16+ | Hindi" [ref=e390] [cursor=pointer]:
+            - /url: https://www.district.in/movies/homebound-movie-tickets-in-gurgaon-MV206138
+            - generic [ref=e394] [cursor=pointer]:
+              - heading "Homebound" [level=5] [ref=e395] [cursor=pointer]
+              - generic [ref=e396] [cursor=pointer]: UA16+ | Hindi
+      - generic [ref=e397]:
+        - generic [ref=e401]: Happening this week
+        - generic [ref=e402]:
+          - generic [ref=e403]:
+            - link "Daily, 7:00 AM onwards Paramotoring at SkyThrill SkyThrill Paragliding Gurgaon NCR, Gurugram ₹1499 onwards" [ref=e404] [cursor=pointer]:
+              - /url: https://www.district.in/events/paramotoring-at-skythrill-2025-buy-tickets
+              - generic [ref=e408] [cursor=pointer]:
+                - generic [ref=e409] [cursor=pointer]: Daily, 7:00 AM onwards
+                - heading "Paramotoring at SkyThrill" [level=5] [ref=e410] [cursor=pointer]
+                - generic [ref=e411] [cursor=pointer]: SkyThrill Paragliding Gurgaon NCR, Gurugram
+                - generic [ref=e412] [cursor=pointer]: ₹1499 onwards
+            - link "offer 20% off up to ₹150 Daily, 9:00 AM onwards E-O-D Adventure Park E-O-D Adventure Park, Delhi/NCR ₹399 onwards" [ref=e413] [cursor=pointer]:
+              - /url: https://www.district.in/events/eod-adventure-park-2025-buy-tickets
+              - generic [ref=e415] [cursor=pointer]:
+                - generic [ref=e417] [cursor=pointer]:
+                  - img "offer" [ref=e418] [cursor=pointer]
+                  - generic [ref=e419] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e420] [cursor=pointer]:
+                  - generic [ref=e421] [cursor=pointer]: Daily, 9:00 AM onwards
+                  - heading "E-O-D Adventure Park" [level=5] [ref=e422] [cursor=pointer]
+                  - generic [ref=e423] [cursor=pointer]: E-O-D Adventure Park, Delhi/NCR
+                  - generic [ref=e424] [cursor=pointer]: ₹399 onwards
+            - link "offer 20% off up to ₹150 Daily, 10:00 AM onwards Bumble Tumble | Sector 83 Bumble Tumble 83, Gurugram ₹499 onwards" [ref=e425] [cursor=pointer]:
+              - /url: https://www.district.in/events/bumble-tumble-sector-83-jul-2025-buy-tickets
+              - generic [ref=e427] [cursor=pointer]:
+                - generic [ref=e429] [cursor=pointer]:
+                  - img "offer" [ref=e430] [cursor=pointer]
+                  - generic [ref=e431] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e432] [cursor=pointer]:
+                  - generic [ref=e433] [cursor=pointer]: Daily, 10:00 AM onwards
+                  - heading "Bumble Tumble | Sector 83" [level=5] [ref=e434] [cursor=pointer]
+                  - generic [ref=e435] [cursor=pointer]: Bumble Tumble 83, Gurugram
+                  - generic [ref=e436] [cursor=pointer]: ₹499 onwards
+            - link "offer 20% off up to ₹200 Sat, 27 Sept – Mon, 6 Oct, 10:00 AM Yansh Adventure Motorsports | Gurugram Yansh Adventure Motorsports Gurugram, Gurugram ₹590 onwards" [ref=e437] [cursor=pointer]:
+              - /url: https://www.district.in/events/yansh-adventure-motorsports-gurugram-aug-2025-buy-tickets
+              - generic [ref=e439] [cursor=pointer]:
+                - generic [ref=e441] [cursor=pointer]:
+                  - img "offer" [ref=e442] [cursor=pointer]
+                  - generic [ref=e443] [cursor=pointer]: 20% off up to ₹200
+                - generic [ref=e444] [cursor=pointer]:
+                  - generic [ref=e445] [cursor=pointer]: Sat, 27 Sept – Mon, 6 Oct, 10:00 AM
+                  - heading "Yansh Adventure Motorsports | Gurugram" [level=5] [ref=e446] [cursor=pointer]
+                  - generic [ref=e447] [cursor=pointer]: Yansh Adventure Motorsports Gurugram, Gurugram
+                  - generic [ref=e448] [cursor=pointer]: ₹590 onwards
+            - link "Sat, 27 Sept – Tue, 30 Sept, Multiple slots Camel & ATV Adventure at Nature Retreat Nature Retreat, Gurugram ₹299 onwards" [ref=e449] [cursor=pointer]:
+              - /url: https://www.district.in/events/camel-atv-adventure-at-nature-retreat-2025-buy-tickets
+              - generic [ref=e453] [cursor=pointer]:
+                - generic [ref=e454] [cursor=pointer]: Sat, 27 Sept – Tue, 30 Sept, Multiple slots
+                - heading "Camel & ATV Adventure at Nature Retreat" [level=5] [ref=e455] [cursor=pointer]
+                - generic [ref=e456] [cursor=pointer]: Nature Retreat, Gurugram
+                - generic [ref=e457] [cursor=pointer]: ₹299 onwards
+            - link "offer 20% off up to ₹150 Sat, 27 Sept – Tue, 30 Sept, 10:00 AM Game Hour Game Hour - Snooker & PS-5 Games, Gurugram ₹200" [ref=e458] [cursor=pointer]:
+              - /url: https://www.district.in/events/game-hour-2025-buy-tickets
+              - generic [ref=e460] [cursor=pointer]:
+                - generic [ref=e462] [cursor=pointer]:
+                  - img "offer" [ref=e463] [cursor=pointer]
+                  - generic [ref=e464] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e465] [cursor=pointer]:
+                  - generic [ref=e466] [cursor=pointer]: Sat, 27 Sept – Tue, 30 Sept, 10:00 AM
+                  - heading "Game Hour" [level=5] [ref=e467] [cursor=pointer]
+                  - generic [ref=e468] [cursor=pointer]: Game Hour - Snooker & PS-5 Games, Gurugram
+                  - generic [ref=e469] [cursor=pointer]: ₹200
+            - link "offer 20% off up to ₹200 Sat, 27 Sept onwards, Multiple Dates KidZania | Delhi NCR KidZania Delhi NCR, Noida ₹708 onwards" [ref=e470] [cursor=pointer]:
+              - /url: https://www.district.in/events/kidzania-delhi-ncr-buy-tickets
+              - generic [ref=e472] [cursor=pointer]:
+                - generic [ref=e474] [cursor=pointer]:
+                  - img "offer" [ref=e475] [cursor=pointer]
+                  - generic [ref=e476] [cursor=pointer]: 20% off up to ₹200
+                - generic [ref=e477] [cursor=pointer]:
+                  - generic [ref=e478] [cursor=pointer]: Sat, 27 Sept onwards, Multiple Dates
+                  - heading "KidZania | Delhi NCR" [level=5] [ref=e479] [cursor=pointer]
+                  - generic [ref=e480] [cursor=pointer]: KidZania Delhi NCR, Noida
+                  - generic [ref=e481] [cursor=pointer]: ₹708 onwards
+            - 'link "offer 20% off up to ₹150 Daily, 10:00 AM onwards Kids Play Zone: The Funny Mouse The Funny Mouse | Play Area, Gurugram ₹800" [ref=e482] [cursor=pointer]':
+              - /url: https://www.district.in/events/kids-play-zone-the-funny-mouse-2025-buy-tickets
+              - generic [ref=e484] [cursor=pointer]:
+                - generic [ref=e486] [cursor=pointer]:
+                  - img "offer" [ref=e487] [cursor=pointer]
+                  - generic [ref=e488] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e489] [cursor=pointer]:
+                  - generic [ref=e490] [cursor=pointer]: Daily, 10:00 AM onwards
+                  - 'heading "Kids Play Zone: The Funny Mouse" [level=5] [ref=e491] [cursor=pointer]'
+                  - generic [ref=e492] [cursor=pointer]: The Funny Mouse | Play Area, Gurugram
+                  - generic [ref=e493] [cursor=pointer]: ₹800
+            - link "offer 20% off up to ₹350 Daily, 10:00 AM onwards Jumpoline Trampoline Park | Gurugram JUMPOLINE, Gurugram ₹700 onwards" [ref=e494] [cursor=pointer]:
+              - /url: https://www.district.in/events/jumpoline-trampoline-park-sector-69-gurugram-jul-2025-buy-tickets
+              - generic [ref=e496] [cursor=pointer]:
+                - generic [ref=e498] [cursor=pointer]:
+                  - img "offer" [ref=e499] [cursor=pointer]
+                  - generic [ref=e500] [cursor=pointer]: 20% off up to ₹350
+                - generic [ref=e501] [cursor=pointer]:
+                  - generic [ref=e502] [cursor=pointer]: Daily, 10:00 AM onwards
+                  - heading "Jumpoline Trampoline Park | Gurugram" [level=5] [ref=e503] [cursor=pointer]
+                  - generic [ref=e504] [cursor=pointer]: JUMPOLINE, Gurugram
+                  - generic [ref=e505] [cursor=pointer]: ₹700 onwards
+            - link "offer 30% off up to ₹300 Sat, 27 Sept – Tue, 30 Sept, Multiple slots Sky Jumper Trampoline Park | ILD Gurugram SkyJumper Trampoline Park - Gurgaon, ILD Trade Centre, Gurugram ₹490 onwards" [ref=e506] [cursor=pointer]:
+              - /url: https://www.district.in/events/sky-jumper-trampoline-park-ild-gurgaon-2025-buy-tickets
+              - generic [ref=e508] [cursor=pointer]:
+                - generic [ref=e510] [cursor=pointer]:
+                  - img "offer" [ref=e511] [cursor=pointer]
+                  - generic [ref=e512] [cursor=pointer]: 30% off up to ₹300
+                - generic [ref=e513] [cursor=pointer]:
+                  - generic [ref=e514] [cursor=pointer]: Sat, 27 Sept – Tue, 30 Sept, Multiple slots
+                  - heading "Sky Jumper Trampoline Park | ILD Gurugram" [level=5] [ref=e515] [cursor=pointer]
+                  - generic [ref=e516] [cursor=pointer]: SkyJumper Trampoline Park - Gurgaon, ILD Trade Centre, Gurugram
+                  - generic [ref=e517] [cursor=pointer]: ₹490 onwards
+            - link "offer 20% off up to ₹150 Sat, 27 Sept – Sun, 5 Oct, 10:00 AM Worlds of Wonder (WOW) - Water Park Worlds of Wonder, Noida ₹149 onwards" [ref=e518] [cursor=pointer]:
+              - /url: https://www.district.in/events/worlds-of-wonder-wow-water-park-2025-buy-tickets
+              - generic [ref=e520] [cursor=pointer]:
+                - generic [ref=e522] [cursor=pointer]:
+                  - img "offer" [ref=e523] [cursor=pointer]
+                  - generic [ref=e524] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e525] [cursor=pointer]:
+                  - generic [ref=e526] [cursor=pointer]: Sat, 27 Sept – Sun, 5 Oct, 10:00 AM
+                  - heading "Worlds of Wonder (WOW) - Water Park" [level=5] [ref=e527] [cursor=pointer]
+                  - generic [ref=e528] [cursor=pointer]: Worlds of Wonder, Noida
+                  - generic [ref=e529] [cursor=pointer]: ₹149 onwards
+            - link "offer Flat 50% off on Trampoline Pass Daily, Multiple slots Zooper India Trampoline Park Zooper India Trampoline Park Gurgaon, Gurugram ₹300 onwards" [ref=e530] [cursor=pointer]:
+              - /url: https://www.district.in/events/zooper-india-trampoline-park-2025-buy-tickets
+              - generic [ref=e532] [cursor=pointer]:
+                - generic [ref=e534] [cursor=pointer]:
+                  - img "offer" [ref=e535] [cursor=pointer]
+                  - generic [ref=e536] [cursor=pointer]: Flat 50% off on Trampoline Pass
+                - generic [ref=e537] [cursor=pointer]:
+                  - generic [ref=e538] [cursor=pointer]: Daily, Multiple slots
+                  - heading "Zooper India Trampoline Park" [level=5] [ref=e539] [cursor=pointer]
+                  - generic [ref=e540] [cursor=pointer]: Zooper India Trampoline Park Gurgaon, Gurugram
+                  - generic [ref=e541] [cursor=pointer]: ₹300 onwards
+          - button [ref=e542] [cursor=pointer]
+      - generic [ref=e544]:
+        - generic [ref=e548]: Sports Mania
+        - generic [ref=e550]:
+          - link "Sun, 28 Sep, 9:00 AM RDS Boxing Showdown Titiksha Public School, Delhi/NCR ₹249 onwards" [ref=e551] [cursor=pointer]:
+            - /url: https://www.district.in/events/rds-boxing-showdown-jun21-2025-buy-tickets
+            - generic [ref=e555] [cursor=pointer]:
+              - generic [ref=e556] [cursor=pointer]: Sun, 28 Sep, 9:00 AM
+              - heading "RDS Boxing Showdown" [level=5] [ref=e557] [cursor=pointer]
+              - generic [ref=e558] [cursor=pointer]: Titiksha Public School, Delhi/NCR
+              - generic [ref=e559] [cursor=pointer]: ₹249 onwards
+          - link "Fri, 21 Nov, 12:00 PM Royal Enfield Motoverse 2025 Hill Top Goa, Goa ₹2499 onwards" [ref=e560] [cursor=pointer]:
+            - /url: https://www.district.in/events/royal-enfield-motoverse-2025-buy-tickets
+            - generic [ref=e564] [cursor=pointer]:
+              - generic [ref=e565] [cursor=pointer]: Fri, 21 Nov, 12:00 PM
+              - heading "Royal Enfield Motoverse 2025" [level=5] [ref=e566] [cursor=pointer]
+              - generic [ref=e567] [cursor=pointer]: Hill Top Goa, Goa
+              - generic [ref=e568] [cursor=pointer]: ₹2499 onwards
+          - 'link "Sun, 19 Oct, 7:30 PM PKL 2025: Telugu Titans vs Gujarat Giants and U Mumba vs Haryana Steelers and Patna Pirates vs Puneri Paltan Thyagaraj stadium, Delhi/NCR ₹400 onwards" [ref=e569] [cursor=pointer]':
+            - /url: https://www.district.in/events/pkl-2025-telugu-titans-vs-gujarat-giants-and-u-mumba-vs-haryana-steelers-and-patna-pirates-vs-puneri-paltan-buy-tickets
+            - generic [ref=e573] [cursor=pointer]:
+              - generic [ref=e574] [cursor=pointer]: Sun, 19 Oct, 7:30 PM
+              - 'heading "PKL 2025: Telugu Titans vs Gujarat Giants and U Mumba vs Haryana Steelers and Patna Pirates vs Puneri Paltan" [level=5] [ref=e575] [cursor=pointer]'
+              - generic [ref=e576] [cursor=pointer]: Thyagaraj stadium, Delhi/NCR
+              - generic [ref=e577] [cursor=pointer]: ₹400 onwards
+      - generic [ref=e578]:
+        - generic [ref=e582]: Best of English movies
+        - generic [ref=e583]:
+          - link "One Battle After Another A | English" [ref=e584] [cursor=pointer]:
+            - /url: https://www.district.in/movies/one-battle-after-another-movie-tickets-in-gurgaon-MV194432
+            - generic [ref=e588] [cursor=pointer]:
+              - heading "One Battle After Another" [level=5] [ref=e589] [cursor=pointer]
+              - generic [ref=e590] [cursor=pointer]: A | English
+          - link "Jurassic World Rebirth UA13+ | English" [ref=e591] [cursor=pointer]:
+            - /url: https://www.district.in/movies/jurassic-world-rebirth-movie-tickets-in-gurgaon-MV178018
+            - generic [ref=e595] [cursor=pointer]:
+              - heading "Jurassic World Rebirth" [level=5] [ref=e596] [cursor=pointer]
+              - generic [ref=e597] [cursor=pointer]: UA13+ | English
+          - 'link "The Fantastic Four: First Steps UA13+ | English" [ref=e598] [cursor=pointer]':
+            - /url: https://www.district.in/movies/the-fantastic-four-first-steps-movie-tickets-in-gurgaon-MV178023
+            - generic [ref=e602] [cursor=pointer]:
+              - 'heading "The Fantastic Four: First Steps" [level=5] [ref=e603] [cursor=pointer]'
+              - generic [ref=e604] [cursor=pointer]: UA13+ | English
+          - link "The Roses A | English" [ref=e605] [cursor=pointer]:
+            - /url: https://www.district.in/movies/the-roses-movie-tickets-in-gurgaon-MV198449
+            - generic [ref=e609] [cursor=pointer]:
+              - heading "The Roses" [level=5] [ref=e610] [cursor=pointer]
+              - generic [ref=e611] [cursor=pointer]: A | English
+      - generic [ref=e612]:
+        - generic [ref=e616]: Offers on Activities
+        - generic [ref=e617]:
+          - generic [ref=e618]:
+            - link "offer 25% off up to ₹300 Daily, Multiple slots Microgravity Gaming Hub Microgravity Ventures Private Limited, Gurugram ₹299 onwards" [ref=e619] [cursor=pointer]:
+              - /url: https://www.district.in/events/microgravity-gaming-hub-2025-buy-tickets
+              - generic [ref=e621] [cursor=pointer]:
+                - generic [ref=e623] [cursor=pointer]:
+                  - img "offer" [ref=e624] [cursor=pointer]
+                  - generic [ref=e625] [cursor=pointer]: 25% off up to ₹300
+                - generic [ref=e626] [cursor=pointer]:
+                  - generic [ref=e627] [cursor=pointer]: Daily, Multiple slots
+                  - heading "Microgravity Gaming Hub" [level=5] [ref=e628] [cursor=pointer]
+                  - generic [ref=e629] [cursor=pointer]: Microgravity Ventures Private Limited, Gurugram
+                  - generic [ref=e630] [cursor=pointer]: ₹299 onwards
+            - link "offer Go Karting tickets at ₹499 Sat, 27 Sept – Sun, 5 Oct, Multiple slots Turbo Track | Go Karting Turbo Track, Gurugram ₹499 onwards" [ref=e631] [cursor=pointer]:
+              - /url: https://www.district.in/events/turbo-track-may29-2025-buy-tickets
+              - generic [ref=e633] [cursor=pointer]:
+                - generic [ref=e635] [cursor=pointer]:
+                  - img "offer" [ref=e636] [cursor=pointer]
+                  - generic [ref=e637] [cursor=pointer]: Go Karting tickets at ₹499
+                - generic [ref=e638] [cursor=pointer]:
+                  - generic [ref=e639] [cursor=pointer]: Sat, 27 Sept – Sun, 5 Oct, Multiple slots
+                  - heading "Turbo Track | Go Karting" [level=5] [ref=e640] [cursor=pointer]
+                  - generic [ref=e641] [cursor=pointer]: Turbo Track, Gurugram
+                  - generic [ref=e642] [cursor=pointer]: ₹499 onwards
+            - link "offer 20% off up to ₹150 Daily, Multiple slots Yes Minister | Essex Farms Yes Minister Bowling, Bar & Kitchen, Delhi/NCR ₹350 onwards" [ref=e643] [cursor=pointer]:
+              - /url: https://www.district.in/events/bowling-blast-pass-yes-minister-2025-buy-tickets
+              - generic [ref=e645] [cursor=pointer]:
+                - generic [ref=e647] [cursor=pointer]:
+                  - img "offer" [ref=e648] [cursor=pointer]
+                  - generic [ref=e649] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e650] [cursor=pointer]:
+                  - generic [ref=e651] [cursor=pointer]: Daily, Multiple slots
+                  - heading "Yes Minister | Essex Farms" [level=5] [ref=e652] [cursor=pointer]
+                  - generic [ref=e653] [cursor=pointer]: Yes Minister Bowling, Bar & Kitchen, Delhi/NCR
+                  - generic [ref=e654] [cursor=pointer]: ₹350 onwards
+            - link "offer 20% off up to ₹150 Daily, Multiple slots NxGT Gaming Lounge NxGT Gaming Lounge, Delhi/NCR ₹80 onwards" [ref=e655] [cursor=pointer]:
+              - /url: https://www.district.in/events/nxgt-gaming-lounge-2025-buy-tickets
+              - generic [ref=e657] [cursor=pointer]:
+                - generic [ref=e659] [cursor=pointer]:
+                  - img "offer" [ref=e660] [cursor=pointer]
+                  - generic [ref=e661] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e662] [cursor=pointer]:
+                  - generic [ref=e663] [cursor=pointer]: Daily, Multiple slots
+                  - heading "NxGT Gaming Lounge" [level=5] [ref=e664] [cursor=pointer]
+                  - generic [ref=e665] [cursor=pointer]: NxGT Gaming Lounge, Delhi/NCR
+                  - generic [ref=e666] [cursor=pointer]: ₹80 onwards
+            - link "offer 20% off up to ₹200 Sat, 27 Sept – Tue, 7 Oct, Multiple slots Formula Karting | Noida Formula Karting, Noida ₹1100 onwards" [ref=e667] [cursor=pointer]:
+              - /url: https://www.district.in/events/formula-karting-noida-2025-buy-tickets
+              - generic [ref=e669] [cursor=pointer]:
+                - generic [ref=e671] [cursor=pointer]:
+                  - img "offer" [ref=e672] [cursor=pointer]
+                  - generic [ref=e673] [cursor=pointer]: 20% off up to ₹200
+                - generic [ref=e674] [cursor=pointer]:
+                  - generic [ref=e675] [cursor=pointer]: Sat, 27 Sept – Tue, 7 Oct, Multiple slots
+                  - heading "Formula Karting | Noida" [level=5] [ref=e676] [cursor=pointer]
+                  - generic [ref=e677] [cursor=pointer]: Formula Karting, Noida
+                  - generic [ref=e678] [cursor=pointer]: ₹1100 onwards
+            - link "offer Flat 60% off on select tickets Daily, Multiple slots Glued Supercharged Glued Supercharged, Noida ₹99 onwards" [ref=e679] [cursor=pointer]:
+              - /url: https://www.district.in/events/glued-supercharged-noida-2025-buy-tickets
+              - generic [ref=e681] [cursor=pointer]:
+                - generic [ref=e683] [cursor=pointer]:
+                  - img "offer" [ref=e684] [cursor=pointer]
+                  - generic [ref=e685] [cursor=pointer]: Flat 60% off on select tickets
+                - generic [ref=e686] [cursor=pointer]:
+                  - generic [ref=e687] [cursor=pointer]: Daily, Multiple slots
+                  - heading "Glued Supercharged" [level=5] [ref=e688] [cursor=pointer]
+                  - generic [ref=e689] [cursor=pointer]: Glued Supercharged, Noida
+                  - generic [ref=e690] [cursor=pointer]: ₹99 onwards
+            - link "offer 20% off up to ₹150 Daily, 11:00 AM onwards Play Station Hub - The Gaming Zone | PlayStation 5 Play Station Hub - The Gaming Zone, Ghaziabad ₹100 onwards" [ref=e691] [cursor=pointer]:
+              - /url: https://www.district.in/events/play-station-hub-the-gaming-zone-playstation-5-2025-buy-tickets
+              - generic [ref=e693] [cursor=pointer]:
+                - generic [ref=e695] [cursor=pointer]:
+                  - img "offer" [ref=e696] [cursor=pointer]
+                  - generic [ref=e697] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e698] [cursor=pointer]:
+                  - generic [ref=e699] [cursor=pointer]: Daily, 11:00 AM onwards
+                  - heading "Play Station Hub - The Gaming Zone | PlayStation 5" [level=5] [ref=e700] [cursor=pointer]
+                  - generic [ref=e701] [cursor=pointer]: Play Station Hub - The Gaming Zone, Ghaziabad
+                  - generic [ref=e702] [cursor=pointer]: ₹100 onwards
+            - link "offer 20% off up to ₹150 Daily, 10:00 AM onwards Play and Plate - Gaming Arena Play and Plate | Gaming Arena, Delhi/NCR ₹80 onwards" [ref=e703] [cursor=pointer]:
+              - /url: https://www.district.in/events/play-and-plate-gaming-arena-2025-buy-tickets
+              - generic [ref=e705] [cursor=pointer]:
+                - generic [ref=e707] [cursor=pointer]:
+                  - img "offer" [ref=e708] [cursor=pointer]
+                  - generic [ref=e709] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e710] [cursor=pointer]:
+                  - generic [ref=e711] [cursor=pointer]: Daily, 10:00 AM onwards
+                  - heading "Play and Plate - Gaming Arena" [level=5] [ref=e712] [cursor=pointer]
+                  - generic [ref=e713] [cursor=pointer]: Play and Plate | Gaming Arena, Delhi/NCR
+                  - generic [ref=e714] [cursor=pointer]: ₹80 onwards
+            - link "offer 20% off up to ₹150 Sat, 27 Sept – Tue, 30 Sept, 4:00 PM Howl VR Gaming Zone Howl VR Gaming Zone (Virtual Reality, Retro Games in Delhi), Delhi/NCR ₹60 onwards" [ref=e715] [cursor=pointer]:
+              - /url: https://www.district.in/events/divyank-nagpal-2025-buy-tickets
+              - generic [ref=e717] [cursor=pointer]:
+                - generic [ref=e719] [cursor=pointer]:
+                  - img "offer" [ref=e720] [cursor=pointer]
+                  - generic [ref=e721] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e722] [cursor=pointer]:
+                  - generic [ref=e723] [cursor=pointer]: Sat, 27 Sept – Tue, 30 Sept, 4:00 PM
+                  - heading "Howl VR Gaming Zone" [level=5] [ref=e724] [cursor=pointer]
+                  - generic [ref=e725] [cursor=pointer]: Howl VR Gaming Zone (Virtual Reality, Retro Games in Delhi), Delhi/NCR
+                  - generic [ref=e726] [cursor=pointer]: ₹60 onwards
+            - link "offer 20% off up to ₹150 Sat, 27 Sept – Tue, 7 Oct, 11:00 AM Ballistic Billiards Club Ballistic Billiards Club, Delhi/NCR ₹350 onwards" [ref=e727] [cursor=pointer]:
+              - /url: https://www.district.in/events/ballistic-billiards-club-2025-buy-tickets
+              - generic [ref=e729] [cursor=pointer]:
+                - generic [ref=e731] [cursor=pointer]:
+                  - img "offer" [ref=e732] [cursor=pointer]
+                  - generic [ref=e733] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e734] [cursor=pointer]:
+                  - generic [ref=e735] [cursor=pointer]: Sat, 27 Sept – Tue, 7 Oct, 11:00 AM
+                  - heading "Ballistic Billiards Club" [level=5] [ref=e736] [cursor=pointer]
+                  - generic [ref=e737] [cursor=pointer]: Ballistic Billiards Club, Delhi/NCR
+                  - generic [ref=e738] [cursor=pointer]: ₹350 onwards
+            - link "offer 20% off up to ₹250 Sat, 27 Sept – Thu, 16 Oct, Multiple slots Jack N Joey | TombEscape Mystery Room JACK N JOEY, Delhi/NCR ₹600 onwards" [ref=e739] [cursor=pointer]:
+              - /url: https://www.district.in/events/jack-n-joey-tombescape-mystery-room-jul-2025-buy-tickets
+              - generic [ref=e741] [cursor=pointer]:
+                - generic [ref=e743] [cursor=pointer]:
+                  - img "offer" [ref=e744] [cursor=pointer]
+                  - generic [ref=e745] [cursor=pointer]: 20% off up to ₹250
+                - generic [ref=e746] [cursor=pointer]:
+                  - generic [ref=e747] [cursor=pointer]: Sat, 27 Sept – Thu, 16 Oct, Multiple slots
+                  - heading "Jack N Joey | TombEscape Mystery Room" [level=5] [ref=e748] [cursor=pointer]
+                  - generic [ref=e749] [cursor=pointer]: JACK N JOEY, Delhi/NCR
+                  - generic [ref=e750] [cursor=pointer]: ₹600 onwards
+            - link "offer 20% off up to ₹150 Sat, 27 Sept – Thu, 2 Oct, 11:00 AM USN Gaming Planet usn gaming planet, Noida ₹150 onwards" [ref=e751] [cursor=pointer]:
+              - /url: https://www.district.in/events/usn-gaming-planet-aug-2025-buy-tickets
+              - generic [ref=e753] [cursor=pointer]:
+                - generic [ref=e755] [cursor=pointer]:
+                  - img "offer" [ref=e756] [cursor=pointer]
+                  - generic [ref=e757] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e758] [cursor=pointer]:
+                  - generic [ref=e759] [cursor=pointer]: Sat, 27 Sept – Thu, 2 Oct, 11:00 AM
+                  - heading "USN Gaming Planet" [level=5] [ref=e760] [cursor=pointer]
+                  - generic [ref=e761] [cursor=pointer]: usn gaming planet, Noida
+                  - generic [ref=e762] [cursor=pointer]: ₹150 onwards
+          - button [ref=e763] [cursor=pointer]
+      - generic [ref=e765]:
+        - generic [ref=e769]: Timeless Hits
+        - link "Tanu Weds Manu Returns (2015) UA | Hindi" [ref=e771] [cursor=pointer]:
+          - /url: https://www.district.in/movies/tanu-weds-manu-returns-2015-movie-tickets-in-gurgaon-MV140702
+          - generic [ref=e775] [cursor=pointer]:
+            - heading "Tanu Weds Manu Returns (2015)" [level=5] [ref=e776] [cursor=pointer]
+            - generic [ref=e777] [cursor=pointer]: UA | Hindi
+      - generic [ref=e778]:
+        - generic [ref=e782]: Artists in your District
+        - generic [ref=e783]:
+          - generic [ref=e784]:
+            - link "Tushar Basra" [ref=e785] [cursor=pointer]:
+              - /url: https://www.district.in/events/tushar-basra/artist
+              - heading "Tushar Basra" [level=5] [ref=e789] [cursor=pointer]
+            - link "Indian Ocean" [ref=e790] [cursor=pointer]:
+              - /url: https://www.district.in/events/indian-ocean/artist
+              - heading "Indian Ocean" [level=5] [ref=e794] [cursor=pointer]
+            - link "Karan Aujla" [ref=e795] [cursor=pointer]:
+              - /url: https://www.district.in/events/karan-aujla/artist
+              - heading "Karan Aujla" [level=5] [ref=e799] [cursor=pointer]
+            - link "Vasu Raina" [ref=e800] [cursor=pointer]:
+              - /url: https://www.district.in/events/vasu-raina/artist
+              - heading "Vasu Raina" [level=5] [ref=e804] [cursor=pointer]
+            - link "Krishna Das" [ref=e805] [cursor=pointer]:
+              - /url: https://www.district.in/events/krishna-das/artist
+              - heading "Krishna Das" [level=5] [ref=e809] [cursor=pointer]
+            - link "Satinder Sartaaj" [ref=e810] [cursor=pointer]:
+              - /url: https://www.district.in/events/satinder-sartaaj/artist
+              - heading "Satinder Sartaaj" [level=5] [ref=e814] [cursor=pointer]
+            - link "Thaikkudam Bridge" [ref=e815] [cursor=pointer]:
+              - /url: https://www.district.in/events/thaikkudam-bridge/artist
+              - heading "Thaikkudam Bridge" [level=5] [ref=e819] [cursor=pointer]
+            - link "Arjun C" [ref=e820] [cursor=pointer]:
+              - /url: https://www.district.in/events/arjun-c/artist
+              - heading "Arjun C" [level=5] [ref=e824] [cursor=pointer]
+            - link "DJ Gouri" [ref=e825] [cursor=pointer]:
+              - /url: https://www.district.in/events/dj_gouri/artist
+              - heading "DJ Gouri" [level=5] [ref=e829] [cursor=pointer]
+            - link "Neeti Palta" [ref=e830] [cursor=pointer]:
+              - /url: https://www.district.in/events/neeti-palta/artist
+              - heading "Neeti Palta" [level=5] [ref=e834] [cursor=pointer]
+          - button [ref=e835] [cursor=pointer]
+      - generic [ref=e837]:
+        - generic [ref=e841]: Best in Comedy
+        - generic [ref=e842]:
+          - generic [ref=e843]:
+            - link "Sat, 18 Oct, 8:00 PM Pratyush Chaubey Live TOT Studio, Delhi/NCR ₹499" [ref=e844] [cursor=pointer]:
+              - /url: https://www.district.in/events/pratyush-chaubey-live-oct18-2025-buy-tickets
+              - generic [ref=e848] [cursor=pointer]:
+                - generic [ref=e849] [cursor=pointer]: Sat, 18 Oct, 8:00 PM
+                - heading "Pratyush Chaubey Live" [level=5] [ref=e850] [cursor=pointer]
+                - generic [ref=e851] [cursor=pointer]: TOT Studio, Delhi/NCR
+                - generic [ref=e852] [cursor=pointer]: ₹499
+            - link "Sat, 22 Nov, 8:00 PM Chhoti Soch | Standup Comedy Show by Shubham Pujari Nerds of Comedy Studio, Gurugram ₹399 onwards" [ref=e853] [cursor=pointer]:
+              - /url: https://www.district.in/events/chhoti-soch-standup-comedy-show-by-shubham-pujari-nov22-2025-buy-tickets
+              - generic [ref=e857] [cursor=pointer]:
+                - generic [ref=e858] [cursor=pointer]: Sat, 22 Nov, 8:00 PM
+                - heading "Chhoti Soch | Standup Comedy Show by Shubham Pujari" [level=5] [ref=e859] [cursor=pointer]
+                - generic [ref=e860] [cursor=pointer]: Nerds of Comedy Studio, Gurugram
+                - generic [ref=e861] [cursor=pointer]: ₹399 onwards
+            - link "Every Sat, 5:00 PM to 7:30 PM Comedy, Poetry, Storytelling & Music - Saturday Open Mic Delhi Unmukt Studio, Delhi/NCR ₹149 onwards" [ref=e862] [cursor=pointer]:
+              - /url: https://www.district.in/events/comedy-poetry-storytelling-music-saturday-open-mic-delhi-nov30-2024-buy-tickets
+              - generic [ref=e866] [cursor=pointer]:
+                - generic [ref=e867] [cursor=pointer]: Every Sat, 5:00 PM to 7:30 PM
+                - heading "Comedy, Poetry, Storytelling & Music - Saturday Open Mic Delhi" [level=5] [ref=e868] [cursor=pointer]
+                - generic [ref=e869] [cursor=pointer]: Unmukt Studio, Delhi/NCR
+                - generic [ref=e870] [cursor=pointer]: ₹149 onwards
+            - link "Sun, 28 Sep onwards, Multiple Dates Unfiltered Comedy ft. Surprise Acts The Spotlight Studio, Delhi/NCR ₹199 onwards" [ref=e871] [cursor=pointer]:
+              - /url: https://www.district.in/events/unfiltered-comedy-ft-surprise-acts-sep26-2025-buy-tickets
+              - generic [ref=e875] [cursor=pointer]:
+                - generic [ref=e876] [cursor=pointer]: Sun, 28 Sep onwards, Multiple Dates
+                - heading "Unfiltered Comedy ft. Surprise Acts" [level=5] [ref=e877] [cursor=pointer]
+                - generic [ref=e878] [cursor=pointer]: The Spotlight Studio, Delhi/NCR
+                - generic [ref=e879] [cursor=pointer]: ₹199 onwards
+            - link "Sun, 28 Sep, 4:00 PM 100% Veg Jokes The Piano Man Jazz Club, Delhi/NCR ₹349" [ref=e880] [cursor=pointer]:
+              - /url: https://www.district.in/events/100-veg-jokes-aug17-2025-buy-tickets
+              - generic [ref=e884] [cursor=pointer]:
+                - generic [ref=e885] [cursor=pointer]: Sun, 28 Sep, 4:00 PM
+                - heading "100% Veg Jokes" [level=5] [ref=e886] [cursor=pointer]
+                - generic [ref=e887] [cursor=pointer]: The Piano Man Jazz Club, Delhi/NCR
+                - generic [ref=e888] [cursor=pointer]: ₹349
+            - link "Sun, 28 Sep, 8:00 PM Weekend Comedy Scene - A Comedy Show at Happy High Happy High, Delhi/NCR ₹299 onwards" [ref=e889] [cursor=pointer]:
+              - /url: https://www.district.in/events/all-star-line-up-a-comedy-show-jul25-2025-buy-tickets
+              - generic [ref=e893] [cursor=pointer]:
+                - generic [ref=e894] [cursor=pointer]: Sun, 28 Sep, 8:00 PM
+                - heading "Weekend Comedy Scene - A Comedy Show at Happy High" [level=5] [ref=e895] [cursor=pointer]
+                - generic [ref=e896] [cursor=pointer]: Happy High, Delhi/NCR
+                - generic [ref=e897] [cursor=pointer]: ₹299 onwards
+            - link "Sun, 12 Oct, 6:00 PM Amit Tiwari Live Laughternation the comedy club hauz khas village, Delhi/NCR ₹299 onwards" [ref=e898] [cursor=pointer]:
+              - /url: https://www.district.in/events/amit-tiwari-live-oct12-2025-buy-tickets
+              - generic [ref=e902] [cursor=pointer]:
+                - generic [ref=e903] [cursor=pointer]: Sun, 12 Oct, 6:00 PM
+                - heading "Amit Tiwari Live" [level=5] [ref=e904] [cursor=pointer]
+                - generic [ref=e905] [cursor=pointer]: Laughternation the comedy club hauz khas village, Delhi/NCR
+                - generic [ref=e906] [cursor=pointer]: ₹299 onwards
+            - 'link "Fri, 10 Oct, 7:30 PM Rajat Chauhan Live: Stand-up Comedy Show Nojoto Creator Hub, Delhi/NCR ₹499" [ref=e907] [cursor=pointer]':
+              - /url: https://www.district.in/events/rajat-chauhan-live-standup-comedy-show-apr6-2025-buy-tickets
+              - generic [ref=e911] [cursor=pointer]:
+                - generic [ref=e912] [cursor=pointer]: Fri, 10 Oct, 7:30 PM
+                - 'heading "Rajat Chauhan Live: Stand-up Comedy Show" [level=5] [ref=e913] [cursor=pointer]'
+                - generic [ref=e914] [cursor=pointer]: Nojoto Creator Hub, Delhi/NCR
+                - generic [ref=e915] [cursor=pointer]: ₹499
+            - link "Tue, 30 Sep, 8:00 PM Shreya & Shashi Live Hideout Comedy Club, Delhi/NCR ₹249 onwards" [ref=e916] [cursor=pointer]:
+              - /url: https://www.district.in/events/shreya-shashi-live-sep30-2025-buy-tickets
+              - generic [ref=e920] [cursor=pointer]:
+                - generic [ref=e921] [cursor=pointer]: Tue, 30 Sep, 8:00 PM
+                - heading "Shreya & Shashi Live" [level=5] [ref=e922] [cursor=pointer]
+                - generic [ref=e923] [cursor=pointer]: Hideout Comedy Club, Delhi/NCR
+                - generic [ref=e924] [cursor=pointer]: ₹249 onwards
+          - button [ref=e925] [cursor=pointer]
+    - generic [ref=e927]:
+      - generic [ref=e928]:
+        - link "app-store" [ref=e931] [cursor=pointer]:
+          - /url: /
+          - img "app-store" [ref=e932] [cursor=pointer]
+        - generic [ref=e933]:
+          - link "Terms & Conditions" [ref=e934] [cursor=pointer]:
+            - /url: /policies/terms-of-service
+            - generic [ref=e935] [cursor=pointer]: Terms & Conditions
+          - link "Privacy Policy" [ref=e936] [cursor=pointer]:
+            - /url: /policies/privacy
+            - generic [ref=e937] [cursor=pointer]: Privacy Policy
+          - link "Contact Us" [ref=e938] [cursor=pointer]:
+            - /url: /contact
+            - generic [ref=e939] [cursor=pointer]: Contact Us
+          - link "List your events" [ref=e940] [cursor=pointer]:
+            - /url: /events/list-your-event
+            - generic [ref=e941] [cursor=pointer]: List your events
+        - generic [ref=e943]:
+          - img "Download the app" [ref=e944]
+          - paragraph [ref=e945]: Scan to download the app
+      - generic [ref=e947]:
+        - generic [ref=e948]: By accessing this page, you confirm that you have read, understood, and agreed to our Terms of Service, Cookie Policy, Privacy Policy, and Content Guidelines. All rights reserved.
+        - generic [ref=e949]:
+          - link "whatsapp-logo" [ref=e950] [cursor=pointer]:
+            - /url: https://whatsapp.com/channel/0029Vb5fR5I6rsQmoskHy10s
+            - img "whatsapp-logo" [ref=e951] [cursor=pointer]
+          - link "Facebook Logo" [ref=e952] [cursor=pointer]:
+            - /url: https://www.facebook.com/districtupdates
+            - img "Facebook Logo" [ref=e953] [cursor=pointer]
+          - link "Instagram Logo" [ref=e954] [cursor=pointer]:
+            - /url: https://www.instagram.com/districtupdates/
+            - img "Instagram Logo" [ref=e955] [cursor=pointer]
+          - link "Twitter Logo" [ref=e956] [cursor=pointer]:
+            - /url: https://x.com/district_india
+            - img "Twitter Logo" [ref=e957] [cursor=pointer]
+          - link "YouTube Logo" [ref=e958] [cursor=pointer]:
+            - /url: https://www.youtube.com/@district.culture
+            - img "YouTube Logo" [ref=e959] [cursor=pointer]
+  - alert [ref=e960]
+  - dialog:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - heading "Select Location" [level=5]
+              - generic:
+                - generic:
+                  - textbox "Search city, area or locality"
+              - button "Use Current Location":
+                - generic:
+                  - generic:
+                    - img "location"
+                  - generic:
+                    - generic: Use Current Location
+            - generic:
+              - generic:
+                - heading "All Cities" [level=5]
+```

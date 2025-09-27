@@ -1,0 +1,1038 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "app-store" [ref=e8] [cursor=pointer]:
+          - /url: /
+          - img "app-store" [ref=e9] [cursor=pointer]
+        - button "Chennai" [ref=e11] [cursor=pointer]:
+          - generic [ref=e12] [cursor=pointer]:
+            - img [ref=e14] [cursor=pointer]
+            - generic [ref=e17] [cursor=pointer]:
+              - generic [ref=e18] [cursor=pointer]: Chennai
+              - generic [ref=e19] [cursor=pointer]: Tamil Nadu
+      - generic [ref=e20]:
+        - generic [ref=e22]:
+          - link "For you" [ref=e23] [cursor=pointer]:
+            - /url: /
+          - link "Dining" [ref=e24] [cursor=pointer]:
+            - /url: /dining/
+          - link "Events" [ref=e25] [cursor=pointer]:
+            - /url: /events/
+          - link "Movies" [ref=e26] [cursor=pointer]:
+            - /url: /movies/
+          - link "Activities" [ref=e27] [cursor=pointer]:
+            - /url: /activities/
+        - generic [ref=e28]:
+          - link "Search for events, movies and restaurants" [ref=e30] [cursor=pointer]:
+            - /url: /search
+            - generic [ref=e31] [cursor=pointer]:
+              - img [ref=e33] [cursor=pointer]
+              - generic [ref=e35] [cursor=pointer]: Search for events, movies and restaurants
+          - button "User Avatar" [ref=e36] [cursor=pointer]:
+            - img [ref=e38] [cursor=pointer]
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e47]: Top Tamil movies near you
+        - generic [ref=e48]:
+          - link "Kushi (2000) Kushi (2000) U | Tamil" [ref=e49] [cursor=pointer]:
+            - /url: https://www.district.in/movies/kushi-2000-movie-tickets-in-chennai-MV206433
+            - generic [ref=e51] [cursor=pointer]:
+              - img "Kushi (2000)" [ref=e52] [cursor=pointer]
+              - generic [ref=e53] [cursor=pointer]:
+                - heading "Kushi (2000)" [level=5] [ref=e54] [cursor=pointer]
+                - generic [ref=e55] [cursor=pointer]: U | Tamil
+          - 'link "Lokah Chapter 1: Chandra Lokah Chapter 1: Chandra UA16+ | Tamil and 1 more" [ref=e56] [cursor=pointer]':
+            - /url: https://www.district.in/movies/lokah-chapter-1-chandra-movie-tickets-in-chennai-MV202649
+            - generic [ref=e58] [cursor=pointer]:
+              - 'img "Lokah Chapter 1: Chandra" [ref=e59] [cursor=pointer]'
+              - generic [ref=e60] [cursor=pointer]:
+                - 'heading "Lokah Chapter 1: Chandra" [level=5] [ref=e61] [cursor=pointer]'
+                - generic [ref=e62] [cursor=pointer]: UA16+ | Tamil and 1 more
+          - link "Shakthi Thirumagan Shakthi Thirumagan UA16+ | Tamil" [ref=e63] [cursor=pointer]:
+            - /url: https://www.district.in/movies/shakthi-thirumagan-movie-tickets-in-chennai-MV193403
+            - generic [ref=e65] [cursor=pointer]:
+              - img "Shakthi Thirumagan" [ref=e66] [cursor=pointer]
+              - generic [ref=e67] [cursor=pointer]:
+                - heading "Shakthi Thirumagan" [level=5] [ref=e68] [cursor=pointer]
+                - generic [ref=e69] [cursor=pointer]: UA16+ | Tamil
+          - link "Kiss Kiss UA13+ | Tamil" [ref=e70] [cursor=pointer]:
+            - /url: https://www.district.in/movies/kiss-movie-tickets-in-chennai-MV190252
+            - generic [ref=e72] [cursor=pointer]:
+              - img "Kiss" [ref=e73] [cursor=pointer]
+              - generic [ref=e74] [cursor=pointer]:
+                - heading "Kiss" [level=5] [ref=e75] [cursor=pointer]
+                - generic [ref=e76] [cursor=pointer]: UA13+ | Tamil
+      - generic [ref=e77]:
+        - generic [ref=e81]: India’s Top Events
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - link "Rock On Harris 3.0 Live In Concert | Chennai Sat, 04 Oct, 7:00 PM Rock On Harris 3.0 Live In Concert | Chennai YMCA Ground, Nandanam, Chennai ₹3499 onwards" [ref=e84] [cursor=pointer]:
+              - /url: https://www.district.in/events/rock-on-harris-3-0-chennai-october-2025-buy-tickets
+              - generic [ref=e86] [cursor=pointer]:
+                - img "Rock On Harris 3.0 Live In Concert | Chennai" [ref=e87] [cursor=pointer]
+                - generic [ref=e88] [cursor=pointer]:
+                  - generic [ref=e89] [cursor=pointer]: Sat, 04 Oct, 7:00 PM
+                  - heading "Rock On Harris 3.0 Live In Concert | Chennai" [level=5] [ref=e90] [cursor=pointer]
+                  - generic [ref=e91] [cursor=pointer]: YMCA Ground, Nandanam, Chennai
+                  - generic [ref=e92] [cursor=pointer]: ₹3499 onwards
+            - link "Quake Halloween Nights ft. Talwiinder Sat, 25 Oct, 7:00 PM Quake Halloween Nights ft. Talwiinder Quake Arena, Hyderabad ₹1199 onwards" [ref=e93] [cursor=pointer]:
+              - /url: https://www.district.in/events/quake-halloween-nights-ft-talwiinder-sep25-2025-buy-tickets
+              - generic [ref=e95] [cursor=pointer]:
+                - img "Quake Halloween Nights ft. Talwiinder" [ref=e96] [cursor=pointer]
+                - generic [ref=e97] [cursor=pointer]:
+                  - generic [ref=e98] [cursor=pointer]: Sat, 25 Oct, 7:00 PM
+                  - heading "Quake Halloween Nights ft. Talwiinder" [level=5] [ref=e99] [cursor=pointer]
+                  - generic [ref=e100] [cursor=pointer]: Quake Arena, Hyderabad
+                  - generic [ref=e101] [cursor=pointer]: ₹1199 onwards
+            - link "Sunidhi Chauhan I Am Home | Live in Pune Sat, 06 Dec, 7:00 PM Sunidhi Chauhan I Am Home | Live in Pune Suryakant Kakade Farms, Pune ₹1399 onwards" [ref=e102] [cursor=pointer]:
+              - /url: https://www.district.in/events/sunidhi-chauhan-i-am-home-live-in-pune-dec-2025-buy-tickets
+              - generic [ref=e104] [cursor=pointer]:
+                - img "Sunidhi Chauhan I Am Home | Live in Pune" [ref=e105] [cursor=pointer]
+                - generic [ref=e106] [cursor=pointer]:
+                  - generic [ref=e107] [cursor=pointer]: Sat, 06 Dec, 7:00 PM
+                  - heading "Sunidhi Chauhan I Am Home | Live in Pune" [level=5] [ref=e108] [cursor=pointer]
+                  - generic [ref=e109] [cursor=pointer]: Suryakant Kakade Farms, Pune
+                  - generic [ref=e110] [cursor=pointer]: ₹1399 onwards
+            - link "A.R. Rahman Live in Pune Sun, 23 Nov, 5:00 PM A.R. Rahman Live in Pune Maharashtra Cricket Association Stadium, Pune ₹1499 onwards" [ref=e111] [cursor=pointer]:
+              - /url: https://www.district.in/events/a-r-rahman-live-in-pune-november-buy-tickets
+              - generic [ref=e113] [cursor=pointer]:
+                - img "A.R. Rahman Live in Pune" [ref=e114] [cursor=pointer]
+                - generic [ref=e115] [cursor=pointer]:
+                  - generic [ref=e116] [cursor=pointer]: Sun, 23 Nov, 5:00 PM
+                  - heading "A.R. Rahman Live in Pune" [level=5] [ref=e117] [cursor=pointer]
+                  - generic [ref=e118] [cursor=pointer]: Maharashtra Cricket Association Stadium, Pune
+                  - generic [ref=e119] [cursor=pointer]: ₹1499 onwards
+            - link "offer Pay only 50% to reserve your tickets 22 Nov - 23 Nov, 3PM Rolling Loud India | Hip-Hop Festival | Karan Aujla, Central Cee Loud Park, Kharghar, Mumbai ₹7000 onwards" [ref=e120] [cursor=pointer]:
+              - /url: https://www.district.in/events/rolling-loud-india-buy-tickets
+              - generic [ref=e122] [cursor=pointer]:
+                - generic [ref=e124] [cursor=pointer]:
+                  - img "offer" [ref=e125] [cursor=pointer]
+                  - generic [ref=e126] [cursor=pointer]: Pay only 50% to reserve your tickets
+                - generic [ref=e127] [cursor=pointer]:
+                  - generic [ref=e128] [cursor=pointer]: 22 Nov - 23 Nov, 3PM
+                  - heading "Rolling Loud India | Hip-Hop Festival | Karan Aujla, Central Cee" [level=5] [ref=e129] [cursor=pointer]
+                  - generic [ref=e130] [cursor=pointer]: Loud Park, Kharghar, Mumbai
+                  - generic [ref=e131] [cursor=pointer]: ₹7000 onwards
+            - link "offer Pay only 50% to reserve your tickets Wed, 29 Oct, 6:30 PM Enrique Iglesias Live in Concert - New Show MMRDA Grounds, Mumbai ₹5000 onwards" [ref=e132] [cursor=pointer]:
+              - /url: https://www.district.in/events/enrique-iglesias-live-in-concert-second-show-2025-buy-tickets
+              - generic [ref=e134] [cursor=pointer]:
+                - generic [ref=e136] [cursor=pointer]:
+                  - img "offer" [ref=e137] [cursor=pointer]
+                  - generic [ref=e138] [cursor=pointer]: Pay only 50% to reserve your tickets
+                - generic [ref=e139] [cursor=pointer]:
+                  - generic [ref=e140] [cursor=pointer]: Wed, 29 Oct, 6:30 PM
+                  - heading "Enrique Iglesias Live in Concert - New Show" [level=5] [ref=e141] [cursor=pointer]
+                  - generic [ref=e142] [cursor=pointer]: MMRDA Grounds, Mumbai
+                  - generic [ref=e143] [cursor=pointer]: ₹5000 onwards
+            - link "October 11 | 7:30PM 70th Hyundai Filmfare Awards 2025 with Gujarat Tourism EKA Arena, Ahmedabad ₹5000 onwards" [ref=e144] [cursor=pointer]:
+              - /url: https://www.district.in/events/70th-hyundai-filmfare-awards-2025-with-gujarat-tourism-buy-tickets
+              - generic [ref=e148] [cursor=pointer]:
+                - generic [ref=e149] [cursor=pointer]: October 11 | 7:30PM
+                - heading "70th Hyundai Filmfare Awards 2025 with Gujarat Tourism" [level=5] [ref=e150] [cursor=pointer]
+                - generic [ref=e151] [cursor=pointer]: EKA Arena, Ahmedabad
+                - generic [ref=e152] [cursor=pointer]: ₹5000 onwards
+            - link "September 27 | 8PM Onwards Maa No Garbo by DJ Toyota Sargam farm, Ahmedabad ₹2000" [ref=e153] [cursor=pointer]:
+              - /url: https://www.district.in/events/maa-no-garbo-by-dj-toyota-sep27-2025-buy-tickets
+              - generic [ref=e157] [cursor=pointer]:
+                - generic [ref=e158] [cursor=pointer]: September 27 | 8PM Onwards
+                - heading "Maa No Garbo by DJ Toyota" [level=5] [ref=e159] [cursor=pointer]
+                - generic [ref=e160] [cursor=pointer]: Sargam farm, Ahmedabad
+                - generic [ref=e161] [cursor=pointer]: ₹2000
+            - link "Sat, 27 Sep – Sun, 28 Sep, 2:00 PM The Great Indian Garba Fest 2.0 NSIC Exhibition Ground Gate 6, Delhi/NCR ₹999 onwards" [ref=e162] [cursor=pointer]:
+              - /url: https://www.district.in/events/the-great-indian-garba-2-2025-buy-tickets
+              - generic [ref=e166] [cursor=pointer]:
+                - generic [ref=e167] [cursor=pointer]: Sat, 27 Sep – Sun, 28 Sep, 2:00 PM
+                - heading "The Great Indian Garba Fest 2.0" [level=5] [ref=e168] [cursor=pointer]
+                - generic [ref=e169] [cursor=pointer]: NSIC Exhibition Ground Gate 6, Delhi/NCR
+                - generic [ref=e170] [cursor=pointer]: ₹999 onwards
+            - link "Sat, 27 Sep, 7:00 PM Dandiya Nights at Rcube Monad Mall | Noida Rcube Monad Noida, Noida ₹1499" [ref=e171] [cursor=pointer]:
+              - /url: https://www.district.in/events/dandiya-nights-at-rcube-monad-mall-noida-sep26-2025-buy-tickets
+              - generic [ref=e175] [cursor=pointer]:
+                - generic [ref=e176] [cursor=pointer]: Sat, 27 Sep, 7:00 PM
+                - heading "Dandiya Nights at Rcube Monad Mall | Noida" [level=5] [ref=e177] [cursor=pointer]
+                - generic [ref=e178] [cursor=pointer]: Rcube Monad Noida, Noida
+                - generic [ref=e179] [cursor=pointer]: ₹1499
+            - link "Sun, 28 Sep, 4:00 PM Rock N Dhol Shubharambh – Delhi's Biggest Disco Dandiya Festival | Navratri 2025 Jawaharlal Nehru Stadium Delhi Gate 2, Delhi/NCR ₹1499 onwards" [ref=e180] [cursor=pointer]:
+              - /url: https://www.district.in/events/rock-n-dhol-shubharambh-delhis-biggest-disco-dandiya-festival-navratri-2025-buy-tickets
+              - generic [ref=e184] [cursor=pointer]:
+                - generic [ref=e185] [cursor=pointer]: Sun, 28 Sep, 4:00 PM
+                - heading "Rock N Dhol Shubharambh – Delhi's Biggest Disco Dandiya Festival | Navratri 2025" [level=5] [ref=e186] [cursor=pointer]
+                - generic [ref=e187] [cursor=pointer]: Jawaharlal Nehru Stadium Delhi Gate 2, Delhi/NCR
+                - generic [ref=e188] [cursor=pointer]: ₹1499 onwards
+            - link "Sun, 28 Sep, 6:00 PM Global Garba Festival 2025 Sunder Nursery, Delhi/NCR ₹1199 onwards" [ref=e189] [cursor=pointer]:
+              - /url: https://www.district.in/events/global-garba-festival-2025-sep26-2025-buy-tickets
+              - generic [ref=e193] [cursor=pointer]:
+                - generic [ref=e194] [cursor=pointer]: Sun, 28 Sep, 6:00 PM
+                - heading "Global Garba Festival 2025" [level=5] [ref=e195] [cursor=pointer]
+                - generic [ref=e196] [cursor=pointer]: Sunder Nursery, Delhi/NCR
+                - generic [ref=e197] [cursor=pointer]: ₹1199 onwards
+          - button [ref=e198] [cursor=pointer]
+      - generic [ref=e200]:
+        - generic [ref=e204]: Premiering this week
+        - generic [ref=e205]:
+          - link "They Call Him OG A | Telugu and 1 more" [ref=e206] [cursor=pointer]:
+            - /url: https://www.district.in/movies/they-call-him-og-movie-tickets-in-chennai-MV171668
+            - generic [ref=e210] [cursor=pointer]:
+              - heading "They Call Him OG" [level=5] [ref=e211] [cursor=pointer]
+              - generic [ref=e212] [cursor=pointer]: A | Telugu and 1 more
+          - link "Shin Chan The Spicy Kasukabe Dancers in India U | Tamil" [ref=e213] [cursor=pointer]:
+            - /url: https://www.district.in/movies/shin-chan-the-spicy-kasukabe-dancers-in-india-movie-tickets-in-chennai-MV198610
+            - generic [ref=e217] [cursor=pointer]:
+              - heading "Shin Chan The Spicy Kasukabe Dancers in India" [level=5] [ref=e218] [cursor=pointer]
+              - generic [ref=e219] [cursor=pointer]: U | Tamil
+          - link "One Battle After Another A | English" [ref=e220] [cursor=pointer]:
+            - /url: https://www.district.in/movies/one-battle-after-another-movie-tickets-in-chennai-MV194432
+            - generic [ref=e224] [cursor=pointer]:
+              - heading "One Battle After Another" [level=5] [ref=e225] [cursor=pointer]
+              - generic [ref=e226] [cursor=pointer]: A | English
+          - 'link "Chainsaw Man - The Movie: Reze Arc A | Japanese" [ref=e227] [cursor=pointer]':
+            - /url: https://www.district.in/movies/chainsaw-man-the-movie-reze-arc-movie-tickets-in-chennai-MV199354
+            - generic [ref=e231] [cursor=pointer]:
+              - 'heading "Chainsaw Man - The Movie: Reze Arc" [level=5] [ref=e232] [cursor=pointer]'
+              - generic [ref=e233] [cursor=pointer]: A | Japanese
+      - generic [ref=e234]:
+        - generic [ref=e238]: Happening this week
+        - generic [ref=e239]:
+          - generic [ref=e240]:
+            - link "offer 20% off up to ₹150 Daily, 9:00 AM onwards VGP Marine Kingdom | Chennai VGP Marine Kingdom, Chennai ₹575 onwards" [ref=e241] [cursor=pointer]:
+              - /url: https://www.district.in/events/vgp-marine-kingdom--chennai-buy-tickets
+              - generic [ref=e243] [cursor=pointer]:
+                - generic [ref=e245] [cursor=pointer]:
+                  - img "offer" [ref=e246] [cursor=pointer]
+                  - generic [ref=e247] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e248] [cursor=pointer]:
+                  - generic [ref=e249] [cursor=pointer]: Daily, 9:00 AM onwards
+                  - heading "VGP Marine Kingdom | Chennai" [level=5] [ref=e250] [cursor=pointer]
+                  - generic [ref=e251] [cursor=pointer]: VGP Marine Kingdom, Chennai
+                  - generic [ref=e252] [cursor=pointer]: ₹575 onwards
+            - link "offer 20% off up to ₹150 Daily, 10:00 AM onwards VGP Universal Kingdom | Chennai VGP Universal Kingdom, Chennai ₹650 onwards" [ref=e253] [cursor=pointer]:
+              - /url: https://www.district.in/events/vgp-universal-kingdom-jan1-1970-buy-tickets
+              - generic [ref=e255] [cursor=pointer]:
+                - generic [ref=e257] [cursor=pointer]:
+                  - img "offer" [ref=e258] [cursor=pointer]
+                  - generic [ref=e259] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e260] [cursor=pointer]:
+                  - generic [ref=e261] [cursor=pointer]: Daily, 10:00 AM onwards
+                  - heading "VGP Universal Kingdom | Chennai" [level=5] [ref=e262] [cursor=pointer]
+                  - generic [ref=e263] [cursor=pointer]: VGP Universal Kingdom, Chennai
+                  - generic [ref=e264] [cursor=pointer]: ₹650 onwards
+            - link "offer 20% off up to ₹150 Daily, 10:00 AM onwards VGP Wonder World | Chennai VGP Wonder World, Chennai ₹400 onwards" [ref=e265] [cursor=pointer]:
+              - /url: https://www.district.in/events/vgp-wonder-world-chennai-may18-2025-buy-tickets
+              - generic [ref=e267] [cursor=pointer]:
+                - generic [ref=e269] [cursor=pointer]:
+                  - img "offer" [ref=e270] [cursor=pointer]
+                  - generic [ref=e271] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e272] [cursor=pointer]:
+                  - generic [ref=e273] [cursor=pointer]: Daily, 10:00 AM onwards
+                  - heading "VGP Wonder World | Chennai" [level=5] [ref=e274] [cursor=pointer]
+                  - generic [ref=e275] [cursor=pointer]: VGP Wonder World, Chennai
+                  - generic [ref=e276] [cursor=pointer]: ₹400 onwards
+            - link "offer 30% off up to ₹300 Sat, 27 Sept – Tue, 30 Sept, 10:30 AM Sky Jumper Trampoline Park | Chennai SkyJumper Trampoline Park - Chennai, Grand Square Mall, Chennai ₹390 onwards" [ref=e277] [cursor=pointer]:
+              - /url: https://www.district.in/events/sky-jumper-trampoline-park-chennai-apr15-2025-buy-tickets
+              - generic [ref=e279] [cursor=pointer]:
+                - generic [ref=e281] [cursor=pointer]:
+                  - img "offer" [ref=e282] [cursor=pointer]
+                  - generic [ref=e283] [cursor=pointer]: 30% off up to ₹300
+                - generic [ref=e284] [cursor=pointer]:
+                  - generic [ref=e285] [cursor=pointer]: Sat, 27 Sept – Tue, 30 Sept, 10:30 AM
+                  - heading "Sky Jumper Trampoline Park | Chennai" [level=5] [ref=e286] [cursor=pointer]
+                  - generic [ref=e287] [cursor=pointer]: SkyJumper Trampoline Park - Chennai, Grand Square Mall, Chennai
+                  - generic [ref=e288] [cursor=pointer]: ₹390 onwards
+            - link "offer 20% off up to ₹150 Daily, 11:00 AM onwards VGP Cyber Kingdom | Chennai VGP Cyber Kingdom, Chennai ₹1000 onwards" [ref=e289] [cursor=pointer]:
+              - /url: https://www.district.in/events/vgp-cyber-kingdom-chennai-buy-tickets
+              - generic [ref=e291] [cursor=pointer]:
+                - generic [ref=e293] [cursor=pointer]:
+                  - img "offer" [ref=e294] [cursor=pointer]
+                  - generic [ref=e295] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e296] [cursor=pointer]:
+                  - generic [ref=e297] [cursor=pointer]: Daily, 11:00 AM onwards
+                  - heading "VGP Cyber Kingdom | Chennai" [level=5] [ref=e298] [cursor=pointer]
+                  - generic [ref=e299] [cursor=pointer]: VGP Cyber Kingdom, Chennai
+                  - generic [ref=e300] [cursor=pointer]: ₹1000 onwards
+            - link "offer 20% off up to ₹150 Sat, 27 Sept – Tue, 30 Sept, 11:00 AM Play 'N' Learn - VR Mall | Chennai Play N' Learn, VR Mall Chennai, Chennai ₹800" [ref=e301] [cursor=pointer]:
+              - /url: https://www.district.in/events/play-n-learn-vr-mall-chennai-may-2025-buy-tickets
+              - generic [ref=e303] [cursor=pointer]:
+                - generic [ref=e305] [cursor=pointer]:
+                  - img "offer" [ref=e306] [cursor=pointer]
+                  - generic [ref=e307] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e308] [cursor=pointer]:
+                  - generic [ref=e309] [cursor=pointer]: Sat, 27 Sept – Tue, 30 Sept, 11:00 AM
+                  - heading "Play 'N' Learn - VR Mall | Chennai" [level=5] [ref=e310] [cursor=pointer]
+                  - generic [ref=e311] [cursor=pointer]: Play N' Learn, VR Mall Chennai, Chennai
+                  - generic [ref=e312] [cursor=pointer]: ₹800
+            - link "offer 20% off up to ₹200 Daily, Multiple slots Go Xtreme Adventures Go Xtreme Adventures, Chennai ₹480" [ref=e313] [cursor=pointer]:
+              - /url: https://www.district.in/events/go-xtreme-adventures-2025-buy-tickets
+              - generic [ref=e315] [cursor=pointer]:
+                - generic [ref=e317] [cursor=pointer]:
+                  - img "offer" [ref=e318] [cursor=pointer]
+                  - generic [ref=e319] [cursor=pointer]: 20% off up to ₹200
+                - generic [ref=e320] [cursor=pointer]:
+                  - generic [ref=e321] [cursor=pointer]: Daily, Multiple slots
+                  - heading "Go Xtreme Adventures" [level=5] [ref=e322] [cursor=pointer]
+                  - generic [ref=e323] [cursor=pointer]: Go Xtreme Adventures, Chennai
+                  - generic [ref=e324] [cursor=pointer]: ₹480
+            - link "offer 20% off up to ₹150 Daily, Multiple slots Snow Kingdom | Chennai Snow Kingdom, Chennai ₹650 onwards" [ref=e325] [cursor=pointer]:
+              - /url: https://www.district.in/events/snow-kingdom-chennai-2025-buy-tickets
+              - generic [ref=e327] [cursor=pointer]:
+                - generic [ref=e329] [cursor=pointer]:
+                  - img "offer" [ref=e330] [cursor=pointer]
+                  - generic [ref=e331] [cursor=pointer]: 20% off up to ₹150
+                - generic [ref=e332] [cursor=pointer]:
+                  - generic [ref=e333] [cursor=pointer]: Daily, Multiple slots
+                  - heading "Snow Kingdom | Chennai" [level=5] [ref=e334] [cursor=pointer]
+                  - generic [ref=e335] [cursor=pointer]: Snow Kingdom, Chennai
+                  - generic [ref=e336] [cursor=pointer]: ₹650 onwards
+            - link "Sat, 27 Sep, 4:00 PM KIDS Carnival Chetpet Ecopark, Chennai ₹199 onwards" [ref=e337] [cursor=pointer]:
+              - /url: https://www.district.in/events/kids-carnival-in-chetpet-eco-park-promoted-by-lake-view-party-hall-10-games-magic-show-puppet-show-mimicry-performance-jan17-2025-buy-tickets
+              - generic [ref=e341] [cursor=pointer]:
+                - generic [ref=e342] [cursor=pointer]: Sat, 27 Sep, 4:00 PM
+                - heading "KIDS Carnival" [level=5] [ref=e343] [cursor=pointer]
+                - generic [ref=e344] [cursor=pointer]: Chetpet Ecopark, Chennai
+                - generic [ref=e345] [cursor=pointer]: ₹199 onwards
+            - 'link "Sat, 27 Sep – Sun, 28 Sep, 5:00 PM Raas Ratri: A Saga of Rhythm, Joy and Colors Ampa Skyone, Chennai ₹850 onwards" [ref=e346] [cursor=pointer]':
+              - /url: https://www.district.in/events/raas-ratri-a-saga-of-rhythm-joy-colors-sep27-2025-buy-tickets
+              - generic [ref=e350] [cursor=pointer]:
+                - generic [ref=e351] [cursor=pointer]: Sat, 27 Sep – Sun, 28 Sep, 5:00 PM
+                - 'heading "Raas Ratri: A Saga of Rhythm, Joy and Colors" [level=5] [ref=e352] [cursor=pointer]'
+                - generic [ref=e353] [cursor=pointer]: Ampa Skyone, Chennai
+                - generic [ref=e354] [cursor=pointer]: ₹850 onwards
+            - link "Sat, 27 Sep, 5:30 PM What's Your STORY? Sahanas - Art your way, Chennai ₹499" [ref=e355] [cursor=pointer]:
+              - /url: https://www.district.in/events/whats-your-story-sep27-2025-buy-tickets
+              - generic [ref=e359] [cursor=pointer]:
+                - generic [ref=e360] [cursor=pointer]: Sat, 27 Sep, 5:30 PM
+                - heading "What's Your STORY?" [level=5] [ref=e361] [cursor=pointer]
+                - generic [ref=e362] [cursor=pointer]: Sahanas - Art your way, Chennai
+                - generic [ref=e363] [cursor=pointer]: ₹499
+            - link "Sun, 28 Sept, 9:30 AM Cyber Security Workshop IIT Madras Research Park, Chennai ₹999" [ref=e364] [cursor=pointer]:
+              - /url: https://www.district.in/events/cyber-security-workshop-sep28-2025-buy-tickets
+              - generic [ref=e368] [cursor=pointer]:
+                - generic [ref=e369] [cursor=pointer]: Sun, 28 Sept, 9:30 AM
+                - heading "Cyber Security Workshop" [level=5] [ref=e370] [cursor=pointer]
+                - generic [ref=e371] [cursor=pointer]: IIT Madras Research Park, Chennai
+                - generic [ref=e372] [cursor=pointer]: ₹999
+          - button [ref=e373] [cursor=pointer]
+      - generic [ref=e375]:
+        - generic [ref=e379]: Sports Mania
+        - generic [ref=e381]:
+          - 'link "Wed, 08 Oct, 8:00 PM PKL 2025: Telugu Titans vs Haryana Steelers and Puneri Paltan vs U Mumba SDAT Multi purpose Indoor Stadium, Chennai ₹150 onwards" [ref=e382] [cursor=pointer]':
+            - /url: https://www.district.in/events/pkl-2025-telugu-titans-vs-haryana-steelers-and-puneri-paltan-vs-u-mumba-buy-tickets
+            - generic [ref=e386] [cursor=pointer]:
+              - generic [ref=e387] [cursor=pointer]: Wed, 08 Oct, 8:00 PM
+              - 'heading "PKL 2025: Telugu Titans vs Haryana Steelers and Puneri Paltan vs U Mumba" [level=5] [ref=e388] [cursor=pointer]'
+              - generic [ref=e389] [cursor=pointer]: SDAT Multi purpose Indoor Stadium, Chennai
+              - generic [ref=e390] [cursor=pointer]: ₹150 onwards
+          - link "Fri, 21 Nov, 12:00 PM Royal Enfield Motoverse 2025 Hill Top Goa, Goa ₹2499 onwards" [ref=e391] [cursor=pointer]:
+            - /url: https://www.district.in/events/royal-enfield-motoverse-2025-buy-tickets
+            - generic [ref=e395] [cursor=pointer]:
+              - generic [ref=e396] [cursor=pointer]: Fri, 21 Nov, 12:00 PM
+              - heading "Royal Enfield Motoverse 2025" [level=5] [ref=e397] [cursor=pointer]
+              - generic [ref=e398] [cursor=pointer]: Hill Top Goa, Goa
+              - generic [ref=e399] [cursor=pointer]: ₹2499 onwards
+          - link "Sat, 11 Oct – Sun, 12 Oct, 7:30 AM AMG Experience | Chennai Madras International Circuit, Chennai ₹90000" [ref=e400] [cursor=pointer]:
+            - /url: https://www.district.in/events/amg-experience-chennai-buy-tickets
+            - generic [ref=e404] [cursor=pointer]:
+              - generic [ref=e405] [cursor=pointer]: Sat, 11 Oct – Sun, 12 Oct, 7:30 AM
+              - heading "AMG Experience | Chennai" [level=5] [ref=e406] [cursor=pointer]
+              - generic [ref=e407] [cursor=pointer]: Madras International Circuit, Chennai
+              - generic [ref=e408] [cursor=pointer]: ₹90000
+          - link "Sun, 26 Oct, 7:30 AM Aquatic Championship 2025 SDAT Aquatic Complex, Chennai ₹150" [ref=e409] [cursor=pointer]:
+            - /url: https://www.district.in/events/aquatic-championship-2015-aug26-2025-buy-tickets
+            - generic [ref=e413] [cursor=pointer]:
+              - generic [ref=e414] [cursor=pointer]: Sun, 26 Oct, 7:30 AM
+              - heading "Aquatic Championship 2025" [level=5] [ref=e415] [cursor=pointer]
+              - generic [ref=e416] [cursor=pointer]: SDAT Aquatic Complex, Chennai
+              - generic [ref=e417] [cursor=pointer]: ₹150
+      - generic [ref=e418]:
+        - generic [ref=e422]: Hits from previous weeks
+        - generic [ref=e423]:
+          - 'link "Lokah Chapter 1: Chandra UA16+ | Tamil and 1 more" [ref=e424] [cursor=pointer]':
+            - /url: https://www.district.in/movies/lokah-chapter-1-chandra-movie-tickets-in-chennai-MV202649
+            - generic [ref=e428] [cursor=pointer]:
+              - 'heading "Lokah Chapter 1: Chandra" [level=5] [ref=e429] [cursor=pointer]'
+              - generic [ref=e430] [cursor=pointer]: UA16+ | Tamil and 1 more
+          - link "Shakthi Thirumagan UA16+ | Tamil" [ref=e431] [cursor=pointer]:
+            - /url: https://www.district.in/movies/shakthi-thirumagan-movie-tickets-in-chennai-MV193403
+            - generic [ref=e435] [cursor=pointer]:
+              - heading "Shakthi Thirumagan" [level=5] [ref=e436] [cursor=pointer]
+              - generic [ref=e437] [cursor=pointer]: UA16+ | Tamil
+          - link "Kiss UA13+ | Tamil" [ref=e438] [cursor=pointer]:
+            - /url: https://www.district.in/movies/kiss-movie-tickets-in-chennai-MV190252
+            - generic [ref=e442] [cursor=pointer]:
+              - heading "Kiss" [level=5] [ref=e443] [cursor=pointer]
+              - generic [ref=e444] [cursor=pointer]: UA13+ | Tamil
+          - link "Madharaasi UA16+ | Tamil" [ref=e445] [cursor=pointer]:
+            - /url: https://www.district.in/movies/madharaasi-movie-tickets-in-chennai-MV190582
+            - generic [ref=e449] [cursor=pointer]:
+              - heading "Madharaasi" [level=5] [ref=e450] [cursor=pointer]
+              - generic [ref=e451] [cursor=pointer]: UA16+ | Tamil
+      - generic [ref=e452]:
+        - generic [ref=e456]: Discover the best of Music Events
+        - generic [ref=e457]:
+          - generic [ref=e458]:
+            - link "Sat, 11 Oct, 7:00 PM Tour De' India - Staccato Live in Concert | Chennai Music Academy, Chennai ₹799 onwards" [ref=e459] [cursor=pointer]:
+              - /url: https://www.district.in/events/tour-de-india-staccato-live-in-concert-chennai-2025-buy-tickets
+              - generic [ref=e463] [cursor=pointer]:
+                - generic [ref=e464] [cursor=pointer]: Sat, 11 Oct, 7:00 PM
+                - heading "Tour De' India - Staccato Live in Concert | Chennai" [level=5] [ref=e465] [cursor=pointer]
+                - generic [ref=e466] [cursor=pointer]: Music Academy, Chennai
+                - generic [ref=e467] [cursor=pointer]: ₹799 onwards
+            - link "offer Pay only 50% to reserve your tickets Sat, 13 Dec, 1:00 PM Echoes of Earth, 2025 Venue to be announced, Bengaluru ₹6499" [ref=e468] [cursor=pointer]:
+              - /url: https://www.district.in/events/echoes-of-earth-music-festival-2025-buy-tickets
+              - generic [ref=e470] [cursor=pointer]:
+                - generic [ref=e472] [cursor=pointer]:
+                  - img "offer" [ref=e473] [cursor=pointer]
+                  - generic [ref=e474] [cursor=pointer]: Pay only 50% to reserve your tickets
+                - generic [ref=e475] [cursor=pointer]:
+                  - generic [ref=e476] [cursor=pointer]: Sat, 13 Dec, 1:00 PM
+                  - heading "Echoes of Earth, 2025" [level=5] [ref=e477] [cursor=pointer]
+                  - generic [ref=e478] [cursor=pointer]: Venue to be announced, Bengaluru
+                  - generic [ref=e479] [cursor=pointer]: ₹6499
+            - link "Sat, 04 Oct, 7:00 PM Rock On Harris 3.0 Live In Concert | Chennai YMCA Ground, Nandanam, Chennai ₹3499 onwards" [ref=e480] [cursor=pointer]:
+              - /url: https://www.district.in/events/rock-on-harris-3-0-chennai-october-2025-buy-tickets
+              - generic [ref=e484] [cursor=pointer]:
+                - generic [ref=e485] [cursor=pointer]: Sat, 04 Oct, 7:00 PM
+                - heading "Rock On Harris 3.0 Live In Concert | Chennai" [level=5] [ref=e486] [cursor=pointer]
+                - generic [ref=e487] [cursor=pointer]: YMCA Ground, Nandanam, Chennai
+                - generic [ref=e488] [cursor=pointer]: ₹3499 onwards
+            - link "offer Pay only 50% to reserve your tickets 22 Nov - 23 Nov, 3PM Rolling Loud India | Hip-Hop Festival | Karan Aujla, Central Cee Loud Park, Kharghar, Mumbai ₹7000 onwards" [ref=e489] [cursor=pointer]:
+              - /url: https://www.district.in/events/rolling-loud-india-buy-tickets
+              - generic [ref=e491] [cursor=pointer]:
+                - generic [ref=e493] [cursor=pointer]:
+                  - img "offer" [ref=e494] [cursor=pointer]
+                  - generic [ref=e495] [cursor=pointer]: Pay only 50% to reserve your tickets
+                - generic [ref=e496] [cursor=pointer]:
+                  - generic [ref=e497] [cursor=pointer]: 22 Nov - 23 Nov, 3PM
+                  - heading "Rolling Loud India | Hip-Hop Festival | Karan Aujla, Central Cee" [level=5] [ref=e498] [cursor=pointer]
+                  - generic [ref=e499] [cursor=pointer]: Loud Park, Kharghar, Mumbai
+                  - generic [ref=e500] [cursor=pointer]: ₹7000 onwards
+            - link "offer Pay only 50% to reserve your tickets Wed, 29 Oct, 6:30 PM Enrique Iglesias Live in Concert - New Show MMRDA Grounds, Mumbai ₹5000 onwards" [ref=e501] [cursor=pointer]:
+              - /url: https://www.district.in/events/enrique-iglesias-live-in-concert-second-show-2025-buy-tickets
+              - generic [ref=e503] [cursor=pointer]:
+                - generic [ref=e505] [cursor=pointer]:
+                  - img "offer" [ref=e506] [cursor=pointer]
+                  - generic [ref=e507] [cursor=pointer]: Pay only 50% to reserve your tickets
+                - generic [ref=e508] [cursor=pointer]:
+                  - generic [ref=e509] [cursor=pointer]: Wed, 29 Oct, 6:30 PM
+                  - heading "Enrique Iglesias Live in Concert - New Show" [level=5] [ref=e510] [cursor=pointer]
+                  - generic [ref=e511] [cursor=pointer]: MMRDA Grounds, Mumbai
+                  - generic [ref=e512] [cursor=pointer]: ₹5000 onwards
+            - link "Royal Enfield Motoverse 2025 Fri, 21 Nov, 12:00 PM Royal Enfield Motoverse 2025 Hill Top Goa, Goa ₹2499 onwards" [ref=e513] [cursor=pointer]:
+              - /url: https://www.district.in/events/royal-enfield-motoverse-2025-buy-tickets
+              - generic [ref=e515] [cursor=pointer]:
+                - img "Royal Enfield Motoverse 2025" [ref=e516] [cursor=pointer]
+                - generic [ref=e517] [cursor=pointer]:
+                  - generic [ref=e518] [cursor=pointer]: Fri, 21 Nov, 12:00 PM
+                  - heading "Royal Enfield Motoverse 2025" [level=5] [ref=e519] [cursor=pointer]
+                  - generic [ref=e520] [cursor=pointer]: Hill Top Goa, Goa
+                  - generic [ref=e521] [cursor=pointer]: ₹2499 onwards
+            - link "Goa Sunsplash 2026 Sat, 17 Jan, 2:00 PM Goa Sunsplash 2026 Thalassa Beach Boutique Resort, Goa ₹4000" [ref=e522] [cursor=pointer]:
+              - /url: https://www.district.in/events/goa-sunsplash-2026-jan17-2026-buy-tickets
+              - generic [ref=e524] [cursor=pointer]:
+                - img "Goa Sunsplash 2026" [ref=e525] [cursor=pointer]
+                - generic [ref=e526] [cursor=pointer]:
+                  - generic [ref=e527] [cursor=pointer]: Sat, 17 Jan, 2:00 PM
+                  - heading "Goa Sunsplash 2026" [level=5] [ref=e528] [cursor=pointer]
+                  - generic [ref=e529] [cursor=pointer]: Thalassa Beach Boutique Resort, Goa
+                  - generic [ref=e530] [cursor=pointer]: ₹4000
+            - link "Sat, 22 Nov, 6:00 PM Vijay Prakash Live in Chennai Express Avenue Mall, Chennai ₹599 onwards" [ref=e531] [cursor=pointer]:
+              - /url: https://www.district.in/events/vijay-prakash-live-in-chennai-nov22-2025-buy-tickets
+              - generic [ref=e535] [cursor=pointer]:
+                - generic [ref=e536] [cursor=pointer]: Sat, 22 Nov, 6:00 PM
+                - heading "Vijay Prakash Live in Chennai" [level=5] [ref=e537] [cursor=pointer]
+                - generic [ref=e538] [cursor=pointer]: Express Avenue Mall, Chennai
+                - generic [ref=e539] [cursor=pointer]: ₹599 onwards
+            - link "offer Pay only 50% to reserve your tickets Sat, 29 Nov, 5:00 PM Sid Sriram Live in Concert | Chennai YMCA, Chennai ₹3000 onwards" [ref=e540] [cursor=pointer]:
+              - /url: https://www.district.in/events/sid-sriram-live-in-concert-chennai-november-2025-buy-tickets
+              - generic [ref=e542] [cursor=pointer]:
+                - generic [ref=e544] [cursor=pointer]:
+                  - img "offer" [ref=e545] [cursor=pointer]
+                  - generic [ref=e546] [cursor=pointer]: Pay only 50% to reserve your tickets
+                - generic [ref=e547] [cursor=pointer]:
+                  - generic [ref=e548] [cursor=pointer]: Sat, 29 Nov, 5:00 PM
+                  - heading "Sid Sriram Live in Concert | Chennai" [level=5] [ref=e549] [cursor=pointer]
+                  - generic [ref=e550] [cursor=pointer]: YMCA, Chennai
+                  - generic [ref=e551] [cursor=pointer]: ₹3000 onwards
+            - link "Sat, 15 Nov, 6:30 PM Nyima Tour - Chennai Vinyl & Brew, Chennai ₹600" [ref=e552] [cursor=pointer]:
+              - /url: https://www.district.in/events/nyima-tour-chennai-nov15-2025-buy-tickets
+              - generic [ref=e556] [cursor=pointer]:
+                - generic [ref=e557] [cursor=pointer]: Sat, 15 Nov, 6:30 PM
+                - heading "Nyima Tour - Chennai" [level=5] [ref=e558] [cursor=pointer]
+                - generic [ref=e559] [cursor=pointer]: Vinyl & Brew, Chennai
+                - generic [ref=e560] [cursor=pointer]: ₹600
+          - button [ref=e561] [cursor=pointer]
+      - generic [ref=e563]:
+        - generic [ref=e567]: Best of English movies
+        - generic [ref=e568]:
+          - link "One Battle After Another A | English" [ref=e569] [cursor=pointer]:
+            - /url: https://www.district.in/movies/one-battle-after-another-movie-tickets-in-chennai-MV194432
+            - generic [ref=e573] [cursor=pointer]:
+              - heading "One Battle After Another" [level=5] [ref=e574] [cursor=pointer]
+              - generic [ref=e575] [cursor=pointer]: A | English
+          - link "F1 The Movie UA16+ | English and 1 more" [ref=e576] [cursor=pointer]:
+            - /url: https://www.district.in/movies/f1-the-movie-movie-tickets-in-chennai-MV175956
+            - generic [ref=e580] [cursor=pointer]:
+              - heading "F1 The Movie" [level=5] [ref=e581] [cursor=pointer]
+              - generic [ref=e582] [cursor=pointer]: UA16+ | English and 1 more
+          - 'link "The Strangers: Chapter 2 A | English" [ref=e583] [cursor=pointer]':
+            - /url: https://www.district.in/movies/the-strangers-chapter-2-movie-tickets-in-chennai-MV175203
+            - generic [ref=e587] [cursor=pointer]:
+              - 'heading "The Strangers: Chapter 2" [level=5] [ref=e588] [cursor=pointer]'
+              - generic [ref=e589] [cursor=pointer]: A | English
+      - generic [ref=e590]:
+        - generic [ref=e594]: Artists in your District
+        - generic [ref=e595]:
+          - generic [ref=e596]:
+            - link "Thaikkudam Bridge" [ref=e597] [cursor=pointer]:
+              - /url: https://www.district.in/events/thaikkudam-bridge/artist
+              - heading "Thaikkudam Bridge" [level=5] [ref=e601] [cursor=pointer]
+            - link "NAV" [ref=e602] [cursor=pointer]:
+              - /url: https://www.district.in/events/nav/artist
+              - heading "NAV" [level=5] [ref=e606] [cursor=pointer]
+            - link "DJ Scheme" [ref=e607] [cursor=pointer]:
+              - /url: https://www.district.in/events/dj-scheme/artist
+              - heading "DJ Scheme" [level=5] [ref=e611] [cursor=pointer]
+            - link "Reble" [ref=e612] [cursor=pointer]:
+              - /url: https://www.district.in/events/reble/artist
+              - heading "Reble" [level=5] [ref=e616] [cursor=pointer]
+            - link "Yung Raja" [ref=e617] [cursor=pointer]:
+              - /url: https://www.district.in/events/yung-raja/artist
+              - heading "Yung Raja" [level=5] [ref=e621] [cursor=pointer]
+            - link "Shreyas" [ref=e622] [cursor=pointer]:
+              - /url: https://www.district.in/events/shreyas/artist
+              - heading "Shreyas" [level=5] [ref=e626] [cursor=pointer]
+            - link "sixbill" [ref=e627] [cursor=pointer]:
+              - /url: https://www.district.in/events/sixbill/artist
+              - heading "sixbill" [level=5] [ref=e631] [cursor=pointer]
+            - link "Haricharan" [ref=e632] [cursor=pointer]:
+              - /url: https://www.district.in/events/hari-charan/artist
+              - heading "Haricharan" [level=5] [ref=e636] [cursor=pointer]
+            - link "Srinisha Jayaseelan" [ref=e637] [cursor=pointer]:
+              - /url: https://www.district.in/events/srinisha-jayaseelan/artist
+              - heading "Srinisha Jayaseelan" [level=5] [ref=e641] [cursor=pointer]
+            - link "Raman Negi" [ref=e642] [cursor=pointer]:
+              - /url: https://www.district.in/events/raman-negi/artist
+              - heading "Raman Negi" [level=5] [ref=e646] [cursor=pointer]
+          - button [ref=e647] [cursor=pointer]
+      - generic [ref=e649]:
+        - generic [ref=e653]: Timeless Hits
+        - generic [ref=e654]:
+          - link "Vinnaithaandi Varuvaayaa (2010) UA | Tamil" [ref=e655] [cursor=pointer]:
+            - /url: https://www.district.in/movies/vinnaithaandi-varuvaayaa-2010-movie-tickets-in-chennai-MV151933
+            - generic [ref=e659] [cursor=pointer]:
+              - heading "Vinnaithaandi Varuvaayaa (2010)" [level=5] [ref=e660] [cursor=pointer]
+              - generic [ref=e661] [cursor=pointer]: UA | Tamil
+          - link "Tanu Weds Manu Returns (2015) UA | Hindi" [ref=e662] [cursor=pointer]:
+            - /url: https://www.district.in/movies/tanu-weds-manu-returns-2015-movie-tickets-in-chennai-MV140702
+            - generic [ref=e666] [cursor=pointer]:
+              - heading "Tanu Weds Manu Returns (2015)" [level=5] [ref=e667] [cursor=pointer]
+              - generic [ref=e668] [cursor=pointer]: UA | Hindi
+    - generic [ref=e669]:
+      - generic [ref=e670]:
+        - link "app-store" [ref=e673] [cursor=pointer]:
+          - /url: /
+          - img "app-store" [ref=e674] [cursor=pointer]
+        - generic [ref=e675]:
+          - link "Terms & Conditions" [ref=e676] [cursor=pointer]:
+            - /url: /policies/terms-of-service
+            - generic [ref=e677] [cursor=pointer]: Terms & Conditions
+          - link "Privacy Policy" [ref=e678] [cursor=pointer]:
+            - /url: /policies/privacy
+            - generic [ref=e679] [cursor=pointer]: Privacy Policy
+          - link "Contact Us" [ref=e680] [cursor=pointer]:
+            - /url: /contact
+            - generic [ref=e681] [cursor=pointer]: Contact Us
+          - link "List your events" [ref=e682] [cursor=pointer]:
+            - /url: /events/list-your-event
+            - generic [ref=e683] [cursor=pointer]: List your events
+        - generic [ref=e685]:
+          - img "Download the app" [ref=e686]
+          - paragraph [ref=e687]: Scan to download the app
+      - generic [ref=e689]:
+        - generic [ref=e690]: By accessing this page, you confirm that you have read, understood, and agreed to our Terms of Service, Cookie Policy, Privacy Policy, and Content Guidelines. All rights reserved.
+        - generic [ref=e691]:
+          - link "Facebook Logo" [ref=e692] [cursor=pointer]:
+            - /url: https://www.facebook.com/districtupdates
+            - img "Facebook Logo" [ref=e693] [cursor=pointer]
+          - link "Instagram Logo" [ref=e694] [cursor=pointer]:
+            - /url: https://www.instagram.com/districtupdates/
+            - img "Instagram Logo" [ref=e695] [cursor=pointer]
+          - link "Twitter Logo" [ref=e696] [cursor=pointer]:
+            - /url: https://x.com/district_india
+            - img "Twitter Logo" [ref=e697] [cursor=pointer]
+          - link "YouTube Logo" [ref=e698] [cursor=pointer]:
+            - /url: https://www.youtube.com/@district.culture
+            - img "YouTube Logo" [ref=e699] [cursor=pointer]
+  - alert [ref=e700]
+  - dialog:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - heading "Select Location" [level=5]
+              - generic:
+                - generic:
+                  - textbox "Search city, area or locality"
+              - button "Use Current Location":
+                - generic:
+                  - generic:
+                    - img "location"
+                  - generic:
+                    - generic: Use Current Location
+            - generic:
+              - generic:
+                - heading "All Cities" [level=5]
+                - generic:
+                  - button "A":
+                    - generic: A
+                  - button "B":
+                    - generic: B
+                  - button "C":
+                    - generic: C
+                  - button "D":
+                    - generic: D
+                  - button "E":
+                    - generic: E
+                  - button "F":
+                    - generic: F
+                  - button "G":
+                    - generic: G
+                  - button "H":
+                    - generic: H
+                  - button "I":
+                    - generic: I
+                  - button "J":
+                    - generic: J
+                  - button "K":
+                    - generic: K
+                  - button "L":
+                    - generic: L
+                  - button "M":
+                    - generic: M
+                  - button "N":
+                    - generic: "N"
+                  - button "O":
+                    - generic: O
+                  - button "P":
+                    - generic: P
+                  - button "Q":
+                    - generic: Q
+                  - button "R":
+                    - generic: R
+                  - button "S":
+                    - generic: S
+                  - button "T":
+                    - generic: T
+                  - button "U":
+                    - generic: U
+                  - button "V":
+                    - generic: V
+                  - button "W":
+                    - generic: W
+                  - button "X":
+                    - generic: X
+                  - button "Y":
+                    - generic: "Y"
+                  - button "Z":
+                    - generic: Z
+                - generic:
+                  - button "Abohar":
+                    - generic: Abohar
+                  - button "Abu Road":
+                    - generic: Abu Road
+                  - button "Achampet":
+                    - generic: Achampet
+                  - button "Acharapakkam":
+                    - generic: Acharapakkam
+                  - button "Addanki":
+                    - generic: Addanki
+                  - button "Adilabad":
+                    - generic: Adilabad
+                  - button "Adipur":
+                    - generic: Adipur
+                  - button "Adoni":
+                    - generic: Adoni
+                  - button "Adoor":
+                    - generic: Adoor
+                  - button "Agar":
+                    - generic: Agar
+                  - button "Agartala":
+                    - generic: Agartala
+                  - button "Agra":
+                    - generic: Agra
+                  - button "Ahmedabad":
+                    - generic: Ahmedabad
+                  - button "Ahmedgarh":
+                    - generic: Ahmedgarh
+                  - button "Ahmednagar":
+                    - generic: Ahmednagar
+                  - button "Ajmer":
+                    - generic: Ajmer
+                  - button "Akbarpur":
+                    - generic: Akbarpur
+                  - button "Akividu":
+                    - generic: Akividu
+                  - button "Akola":
+                    - generic: Akola
+                  - button "Alakode":
+                    - generic: Alakode
+                  - button "Alangayam":
+                    - generic: Alangayam
+                  - button "Alangudi":
+                    - generic: Alangudi
+                  - button "Alappuzha":
+                    - generic: Alappuzha
+                  - button "Aligarh":
+                    - generic: Aligarh
+                  - button "Allagadda":
+                    - generic: Allagadda
+                  - button "Almora":
+                    - generic: Almora
+                  - button "Alwar":
+                    - generic: Alwar
+                  - button "Amalapuram":
+                    - generic: Amalapuram
+                  - button "Amalner":
+                    - generic: Amalner
+                  - button "Amangal":
+                    - generic: Amangal
+                  - button "Ambajogai":
+                    - generic: Ambajogai
+                  - button "Ambala":
+                    - generic: Ambala
+                  - button "Amballur":
+                    - generic: Amballur
+                  - button "Ambasamudram":
+                    - generic: Ambasamudram
+                  - button "Ambernath":
+                    - generic: Ambernath
+                  - button "Ambikapur":
+                    - generic: Ambikapur
+                  - button "Ambur":
+                    - generic: Ambur
+                  - button "Ammaiyarkuppam":
+                    - generic: Ammaiyarkuppam
+                  - button "Amravati":
+                    - generic: Amravati
+                  - button "Amreli":
+                    - generic: Amreli
+                  - button "Amritsar":
+                    - generic: Amritsar
+                  - button "Amroha":
+                    - generic: Amroha
+                  - button "Anaikatti":
+                    - generic: Anaikatti
+                  - button "Anakapalle":
+                    - generic: Anakapalle
+                  - button "Anand":
+                    - generic: Anand
+                  - button "Anandapuram":
+                    - generic: Anandapuram
+                  - button "Anantapur":
+                    - generic: Anantapur
+                  - button "Anaparthi":
+                    - generic: Anaparthi
+                  - button "Anaparthy":
+                    - generic: Anaparthy
+                  - button "Andimadam":
+                    - generic: Andimadam
+                  - button "Andul":
+                    - generic: Andul
+                  - button "Angadipuram":
+                    - generic: Angadipuram
+                  - button "Angamaly":
+                    - generic: Angamaly
+                  - button "Angara":
+                    - generic: Angara
+                  - button "Angul":
+                    - generic: Angul
+                  - button "Anjar":
+                    - generic: Anjar
+                  - button "Ankleshwar":
+                    - generic: Ankleshwar
+                  - button "Ankola":
+                    - generic: Ankola
+                  - button "Annur":
+                    - generic: Annur
+                  - button "Anthiyur":
+                    - generic: Anthiyur
+                  - button "Arakkonam":
+                    - generic: Arakkonam
+                  - button "Arakkunnam":
+                    - generic: Arakkunnam
+                  - button "Arambagh":
+                    - generic: Arambagh
+                  - button "Aranthangi":
+                    - generic: Aranthangi
+                  - button "Arcot":
+                    - generic: Arcot
+                  - button "Ariyalur":
+                    - generic: Ariyalur
+                  - button "Armoor":
+                    - generic: Armoor
+                  - button "Arni":
+                    - generic: Arni
+                  - button "Arumbavur":
+                    - generic: Arumbavur
+                  - button "Aruppukkottai":
+                    - generic: Aruppukkottai
+                  - button "Asansol":
+                    - generic: Asansol
+                  - button "Ashoknagar":
+                    - generic: Ashoknagar
+                  - button "Ashta":
+                    - generic: Ashta
+                  - button "Ashtamichira":
+                    - generic: Ashtamichira
+                  - button "Atchutapuram":
+                    - generic: Atchutapuram
+                  - button "Athagarh":
+                    - generic: Athagarh
+                  - button "Atmakur":
+                    - generic: Atmakur
+                  - button "Atmakur Nellore":
+                    - generic: Atmakur Nellore
+                  - button "Atraulia":
+                    - generic: Atraulia
+                  - button "Attili":
+                    - generic: Attili
+                  - button "Attur":
+                    - generic: Attur
+                  - button "Aurangabad":
+                    - generic: Aurangabad
+                  - button "Aurangabad":
+                    - generic: Aurangabad
+                  - button "Aurangabad (West Bengal)":
+                    - generic: Aurangabad (West Bengal)
+                  - button "Authoor":
+                    - generic: Authoor
+                  - button "Avinashi":
+                    - generic: Avinashi
+                  - button "Ayodhya":
+                    - generic: Ayodhya
+                  - button "Azamgarh":
+                    - generic: Azamgarh
+  - dialog [ref=e701]:
+    - generic [ref=e705]:
+      - generic [ref=e706]:
+        - generic [ref=e708]:
+          - generic:
+            - generic:
+              - generic: Search for 'Lunch Places in Town'
+          - textbox [active] [ref=e709]
+        - generic [ref=e710]:
+          - button "All" [ref=e711] [cursor=pointer]:
+            - generic [ref=e712] [cursor=pointer]: All
+          - button "Dining" [ref=e713] [cursor=pointer]:
+            - generic [ref=e714] [cursor=pointer]: Dining
+          - button "Events" [ref=e715] [cursor=pointer]:
+            - generic [ref=e716] [cursor=pointer]: Events
+          - button "Movies" [ref=e717] [cursor=pointer]:
+            - generic [ref=e718] [cursor=pointer]: Movies
+          - button "Activity" [ref=e719] [cursor=pointer]:
+            - generic [ref=e720] [cursor=pointer]: Activity
+      - generic [ref=e723]:
+        - generic [ref=e724]: Trending in Chennai
+        - generic [ref=e725]:
+          - link "They Call Him OG They Call Him OG Movie" [ref=e728] [cursor=pointer]:
+            - /url: https://www.district.in/movies/they-call-him-og-movie-tickets-in-chennai-MV171668
+            - img "They Call Him OG" [ref=e729] [cursor=pointer]
+            - generic [ref=e730] [cursor=pointer]:
+              - heading "They Call Him OG" [level=5] [ref=e731] [cursor=pointer]
+              - generic [ref=e732] [cursor=pointer]: Movie
+          - link "Sid Sriram Live in Concert | Chennai Sid Sriram Live in Concert | Chennai Event" [ref=e735] [cursor=pointer]:
+            - /url: https://www.district.in/events/sid-sriram-live-in-concert-chennai-november-2025-buy-tickets
+            - img "Sid Sriram Live in Concert | Chennai" [ref=e736] [cursor=pointer]
+            - generic [ref=e737] [cursor=pointer]:
+              - heading "Sid Sriram Live in Concert | Chennai" [level=5] [ref=e738] [cursor=pointer]
+              - generic [ref=e739] [cursor=pointer]: Event
+          - link "Fifth Fifth Restaurant" [ref=e742] [cursor=pointer]:
+            - /url: https://www.district.in/dining/chennai/fifth-palavakkam
+            - img "Fifth" [ref=e743] [cursor=pointer]
+            - generic [ref=e744] [cursor=pointer]:
+              - heading "Fifth" [level=5] [ref=e745] [cursor=pointer]
+              - generic [ref=e746] [cursor=pointer]: Restaurant
+          - link "Hanumankind Hanumankind Artist" [ref=e749] [cursor=pointer]:
+            - /url: https://www.district.in/events/hanumankind/artist
+            - img "Hanumankind" [ref=e750] [cursor=pointer]
+            - generic [ref=e751] [cursor=pointer]:
+              - heading "Hanumankind" [level=5] [ref=e752] [cursor=pointer]
+              - generic [ref=e753] [cursor=pointer]: Artist
+          - link "Kushi (2000) Kushi (2000) Movie" [ref=e756] [cursor=pointer]:
+            - /url: https://www.district.in/movies/kushi-2000-movie-tickets-in-chennai-MV206433
+            - img "Kushi (2000)" [ref=e757] [cursor=pointer]
+            - generic [ref=e758] [cursor=pointer]:
+              - heading "Kushi (2000)" [level=5] [ref=e759] [cursor=pointer]
+              - generic [ref=e760] [cursor=pointer]: Movie
+          - link "Rock On Harris 3.0 Live In Concert | Chennai Rock On Harris 3.0 Live In Concert | Chennai Event" [ref=e763] [cursor=pointer]:
+            - /url: https://www.district.in/events/rock-on-harris-3-0-chennai-october-2025-buy-tickets
+            - img "Rock On Harris 3.0 Live In Concert | Chennai" [ref=e764] [cursor=pointer]
+            - generic [ref=e765] [cursor=pointer]:
+              - heading "Rock On Harris 3.0 Live In Concert | Chennai" [level=5] [ref=e766] [cursor=pointer]
+              - generic [ref=e767] [cursor=pointer]: Event
+          - link "The Manam The Manam Restaurant" [ref=e770] [cursor=pointer]:
+            - /url: https://www.district.in/dining/chennai/the-manam-1-east-coast-road-ecr
+            - img "The Manam" [ref=e771] [cursor=pointer]
+            - generic [ref=e772] [cursor=pointer]:
+              - heading "The Manam" [level=5] [ref=e773] [cursor=pointer]
+              - generic [ref=e774] [cursor=pointer]: Restaurant
+          - link "Hari Priya Hari Priya Artist" [ref=e777] [cursor=pointer]:
+            - /url: https://www.district.in/events/hari-priya/artist
+            - img "Hari Priya" [ref=e778] [cursor=pointer]
+            - generic [ref=e779] [cursor=pointer]:
+              - heading "Hari Priya" [level=5] [ref=e780] [cursor=pointer]
+              - generic [ref=e781] [cursor=pointer]: Artist
+          - link "Shakthi Thirumagan Shakthi Thirumagan Movie" [ref=e784] [cursor=pointer]:
+            - /url: https://www.district.in/movies/shakthi-thirumagan-movie-tickets-in-chennai-MV193403
+            - img "Shakthi Thirumagan" [ref=e785] [cursor=pointer]
+            - generic [ref=e786] [cursor=pointer]:
+              - heading "Shakthi Thirumagan" [level=5] [ref=e787] [cursor=pointer]
+              - generic [ref=e788] [cursor=pointer]: Movie
+          - link "A.R. Rahman Live in Hyderabad A.R. Rahman Live in Hyderabad Event" [ref=e791] [cursor=pointer]:
+            - /url: https://www.district.in/events/ar-rahman-the-wonderment-hyderabad-2025-buy-tickets
+            - img "A.R. Rahman Live in Hyderabad" [ref=e792] [cursor=pointer]
+            - generic [ref=e793] [cursor=pointer]:
+              - heading "A.R. Rahman Live in Hyderabad" [level=5] [ref=e794] [cursor=pointer]
+              - generic [ref=e795] [cursor=pointer]: Event
+          - link "Soroco House Soroco House Restaurant" [ref=e798] [cursor=pointer]:
+            - /url: https://www.district.in/dining/chennai/soroco-house-sholinganallur
+            - img "Soroco House" [ref=e799] [cursor=pointer]
+            - generic [ref=e800] [cursor=pointer]:
+              - heading "Soroco House" [level=5] [ref=e801] [cursor=pointer]
+              - generic [ref=e802] [cursor=pointer]: Restaurant
+          - link "Don Toliver Don Toliver Artist" [ref=e805] [cursor=pointer]:
+            - /url: https://www.district.in/events/don-toliver/artist
+            - img "Don Toliver" [ref=e806] [cursor=pointer]
+            - generic [ref=e807] [cursor=pointer]:
+              - heading "Don Toliver" [level=5] [ref=e808] [cursor=pointer]
+              - generic [ref=e809] [cursor=pointer]: Artist
+          - 'link "Lokah Chapter 1: Chandra Movie" [ref=e812] [cursor=pointer]':
+            - /url: https://www.district.in/movies/lokah-chapter-1-chandra-movie-tickets-in-chennai-MV202649
+            - generic [ref=e814] [cursor=pointer]:
+              - 'heading "Lokah Chapter 1: Chandra" [level=5] [ref=e815] [cursor=pointer]'
+              - generic [ref=e816] [cursor=pointer]: Movie
+          - 'link "Cyber Ninjas: Ethical Hacking & Cyber Security | 2 Days Workshop | IIT Madras Research Park Event" [ref=e819] [cursor=pointer]':
+            - /url: https://www.district.in/events/cyber-ninjas-ethical-hacking-and-cyber-security-2-days-workshop-at-iit-madras-research-park-oct4-2025-buy-tickets
+            - generic [ref=e821] [cursor=pointer]:
+              - 'heading "Cyber Ninjas: Ethical Hacking & Cyber Security | 2 Days Workshop | IIT Madras Research Park" [level=5] [ref=e822] [cursor=pointer]'
+              - generic [ref=e823] [cursor=pointer]: Event
+          - link "Zodiac - All Day Dining Restaurant" [ref=e826] [cursor=pointer]:
+            - /url: https://www.district.in/dining/chennai/zodiac-all-day-dining-kanathur
+            - generic [ref=e828] [cursor=pointer]:
+              - heading "Zodiac - All Day Dining" [level=5] [ref=e829] [cursor=pointer]
+              - generic [ref=e830] [cursor=pointer]: Restaurant
+          - link "Raman Negi Artist" [ref=e833] [cursor=pointer]:
+            - /url: https://www.district.in/events/raman-negi/artist
+            - generic [ref=e835] [cursor=pointer]:
+              - heading "Raman Negi" [level=5] [ref=e836] [cursor=pointer]
+              - generic [ref=e837] [cursor=pointer]: Artist
+          - link "Balti Movie" [ref=e840] [cursor=pointer]:
+            - /url: https://www.district.in/movies/balti-movie-tickets-in-chennai-MV199868
+            - generic [ref=e842] [cursor=pointer]:
+              - heading "Balti" [level=5] [ref=e843] [cursor=pointer]
+              - generic [ref=e844] [cursor=pointer]: Movie
+          - link "Henrique Camacho | Live in Chennai Event" [ref=e847] [cursor=pointer]:
+            - /url: https://www.district.in/events/henrique-camacho-live-in-chennai-oct12-2025-buy-tickets
+            - generic [ref=e849] [cursor=pointer]:
+              - heading "Henrique Camacho | Live in Chennai" [level=5] [ref=e850] [cursor=pointer]
+              - generic [ref=e851] [cursor=pointer]: Event
+          - link "The Dome - Le Royal Meridien Restaurant" [ref=e854] [cursor=pointer]:
+            - /url: https://www.district.in/dining/chennai/the-dome-le-royal-meridien-st-thomas-mount
+            - generic [ref=e856] [cursor=pointer]:
+              - heading "The Dome - Le Royal Meridien" [level=5] [ref=e857] [cursor=pointer]
+              - generic [ref=e858] [cursor=pointer]: Restaurant
+          - link "Wild Wild Women Artist" [ref=e861] [cursor=pointer]:
+            - /url: https://www.district.in/events/wild-wild-women-/artist
+            - generic [ref=e863] [cursor=pointer]:
+              - heading "Wild Wild Women" [level=5] [ref=e864] [cursor=pointer]
+              - generic [ref=e865] [cursor=pointer]: Artist
+          - link "Kiss Movie" [ref=e868] [cursor=pointer]:
+            - /url: https://www.district.in/movies/kiss-movie-tickets-in-chennai-MV190252
+            - generic [ref=e870] [cursor=pointer]:
+              - heading "Kiss" [level=5] [ref=e871] [cursor=pointer]
+              - generic [ref=e872] [cursor=pointer]: Movie
+          - link "Aquatic Championship 2025 Event" [ref=e875] [cursor=pointer]:
+            - /url: https://www.district.in/events/aquatic-championship-2015-aug26-2025-buy-tickets
+            - generic [ref=e877] [cursor=pointer]:
+              - heading "Aquatic Championship 2025" [level=5] [ref=e878] [cursor=pointer]
+              - generic [ref=e879] [cursor=pointer]: Event
+          - link "Sharief Bhai Biryani Restaurant" [ref=e882] [cursor=pointer]:
+            - /url: https://www.district.in/dining/chennai/sharief-bhai-biryani-egatoor
+            - generic [ref=e884] [cursor=pointer]:
+              - heading "Sharief Bhai Biryani" [level=5] [ref=e885] [cursor=pointer]
+              - generic [ref=e886] [cursor=pointer]: Restaurant
+          - link "Enrique Iglesias Artist" [ref=e889] [cursor=pointer]:
+            - /url: https://www.district.in/events/enrique-iglesias/artist
+            - generic [ref=e891] [cursor=pointer]:
+              - heading "Enrique Iglesias" [level=5] [ref=e892] [cursor=pointer]
+              - generic [ref=e893] [cursor=pointer]: Artist
+          - link "Shin Chan The Spicy Kasukabe Dancers in India Movie" [ref=e896] [cursor=pointer]:
+            - /url: https://www.district.in/movies/shin-chan-the-spicy-kasukabe-dancers-in-india-movie-tickets-in-chennai-MV198610
+            - generic [ref=e898] [cursor=pointer]:
+              - heading "Shin Chan The Spicy Kasukabe Dancers in India" [level=5] [ref=e899] [cursor=pointer]
+              - generic [ref=e900] [cursor=pointer]: Movie
+          - link "Nyima Tour - Chennai Event" [ref=e903] [cursor=pointer]:
+            - /url: https://www.district.in/events/nyima-tour-chennai-nov15-2025-buy-tickets
+            - generic [ref=e905] [cursor=pointer]:
+              - heading "Nyima Tour - Chennai" [level=5] [ref=e906] [cursor=pointer]
+              - generic [ref=e907] [cursor=pointer]: Event
+          - link "Brews & Beyond Restaurant" [ref=e910] [cursor=pointer]:
+            - /url: https://www.district.in/dining/chennai/brews-beyond-besant-nagar
+            - generic [ref=e912] [cursor=pointer]:
+              - heading "Brews & Beyond" [level=5] [ref=e913] [cursor=pointer]
+              - generic [ref=e914] [cursor=pointer]: Restaurant
+          - link "One Battle After Another Movie" [ref=e917] [cursor=pointer]:
+            - /url: https://www.district.in/movies/one-battle-after-another-movie-tickets-in-chennai-MV194432
+            - generic [ref=e919] [cursor=pointer]:
+              - heading "One Battle After Another" [level=5] [ref=e920] [cursor=pointer]
+              - generic [ref=e921] [cursor=pointer]: Movie
+          - link "Enrique Iglesias Live in Concert - New Show Event" [ref=e924] [cursor=pointer]:
+            - /url: https://www.district.in/events/enrique-iglesias-live-in-concert-second-show-2025-buy-tickets
+            - generic [ref=e926] [cursor=pointer]:
+              - heading "Enrique Iglesias Live in Concert - New Show" [level=5] [ref=e927] [cursor=pointer]
+              - generic [ref=e928] [cursor=pointer]: Event
+          - link "Theobroma Restaurant" [ref=e931] [cursor=pointer]:
+            - /url: https://www.district.in/dining/chennai/theobroma-chromepet
+            - generic [ref=e933] [cursor=pointer]:
+              - heading "Theobroma" [level=5] [ref=e934] [cursor=pointer]
+              - generic [ref=e935] [cursor=pointer]: Restaurant
+          - link "Madharaasi Movie" [ref=e938] [cursor=pointer]:
+            - /url: https://www.district.in/movies/madharaasi-movie-tickets-in-chennai-MV190582
+            - generic [ref=e940] [cursor=pointer]:
+              - heading "Madharaasi" [level=5] [ref=e941] [cursor=pointer]
+              - generic [ref=e942] [cursor=pointer]: Movie
+          - link "VGP Playy Kingdom | Chennai Event" [ref=e945] [cursor=pointer]:
+            - /url: https://www.district.in/events/vgp-playy-kingdom-chennai-2025-buy-tickets
+            - generic [ref=e947] [cursor=pointer]:
+              - heading "VGP Playy Kingdom | Chennai" [level=5] [ref=e948] [cursor=pointer]
+              - generic [ref=e949] [cursor=pointer]: Event
+          - link "Ambur Star Briyani Restaurant" [ref=e952] [cursor=pointer]:
+            - /url: https://www.district.in/dining/chennai/ambur-star-briyani-sholinganallur
+            - generic [ref=e954] [cursor=pointer]:
+              - heading "Ambur Star Briyani" [level=5] [ref=e955] [cursor=pointer]
+              - generic [ref=e956] [cursor=pointer]: Restaurant
+          - 'link "Chainsaw Man - The Movie: Reze Arc Movie" [ref=e959] [cursor=pointer]':
+            - /url: https://www.district.in/movies/chainsaw-man-the-movie-reze-arc-movie-tickets-in-chennai-MV199354
+            - generic [ref=e961] [cursor=pointer]:
+              - 'heading "Chainsaw Man - The Movie: Reze Arc" [level=5] [ref=e962] [cursor=pointer]'
+              - generic [ref=e963] [cursor=pointer]: Movie
+          - link "Drone Technology | 2 Days Workshop | IIT Madras Research Park Event" [ref=e966] [cursor=pointer]:
+            - /url: https://www.district.in/events/drone-technology-2-days-workshop-at-iit-madras-research-park-oct4-2025-buy-tickets
+            - generic [ref=e968] [cursor=pointer]:
+              - heading "Drone Technology | 2 Days Workshop | IIT Madras Research Park" [level=5] [ref=e969] [cursor=pointer]
+              - generic [ref=e970] [cursor=pointer]: Event
+          - link "VGP Marine Kingdom | Chennai Event" [ref=e973] [cursor=pointer]:
+            - /url: https://www.district.in/events/vgp-marine-kingdom--chennai-buy-tickets
+            - generic [ref=e975] [cursor=pointer]:
+              - heading "VGP Marine Kingdom | Chennai" [level=5] [ref=e976] [cursor=pointer]
+              - generic [ref=e977] [cursor=pointer]: Event
+          - link "AI and Bio-Informatics | 2 Days Workshop | IIT Madras Research Park Event" [ref=e980] [cursor=pointer]:
+            - /url: https://www.district.in/events/ai-and-bioinformatics-2-days-workshop-at-iit-madras-research-park-oct4-2025-buy-tickets
+            - generic [ref=e982] [cursor=pointer]:
+              - heading "AI and Bio-Informatics | 2 Days Workshop | IIT Madras Research Park" [level=5] [ref=e983] [cursor=pointer]
+              - generic [ref=e984] [cursor=pointer]: Event
+```

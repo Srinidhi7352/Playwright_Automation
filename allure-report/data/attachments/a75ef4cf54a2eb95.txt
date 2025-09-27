@@ -1,0 +1,10 @@
+Language 1: Hindi
+Language 2: English
+Language 3: Japanese
+Language 4: Malayalam
+Language 5: Telugu
+Language 6: Bengali
+Language 7: Tamil
+Language 8: Marathi
+Language 9: Punjabi
+Language 10: Manipuri
